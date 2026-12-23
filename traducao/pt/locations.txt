@@ -1,0 +1,38 @@
+0|Menu principal
+1|As Ruínas I
+2|O Templo do Sol
+3|A Costa Abandonada
+4|O Círculo de Pedra
+5|Escadaria para o Céu
+6|As Ruínas sobre o Mar
+7|A Encruzilhada
+8|O Observatório
+9|A Arena da Morte
+10|As Ruínas II
+11|A Grande Fenda
+12|O Caminho de Pedra
+13|A Concha
+14|Os Grandes Portões
+15|A Ponte em Arco
+16|Os Penhascos
+17|O Caminho do Templo
+18|O Templo das Trevas
+19|O Templo das Trevas (entardecer)
+20|A Longa Descida
+21|A Costa Abandonada (entardecer)
+22|O Círculo de Pedra (entardecer)
+23|Escadaria para o Céu (entardecer)
+24|As Ruínas sobre o Mar (entardecer)
+25|A Encruzilhada (entardecer)
+26|O Observatório (entardecer)
+27|A Arena da Morte (entardecer)
+28|As Ruínas II (entardecer)
+29|A Grande Fenda (entardecer)
+30|O Caminho de Pedra (entardecer)
+31|A Concha (entardecer)
+32|Os Grandes Portões (entardecer)
+33|Os Grandes Portões (noite escura)
+34|A Entrada do Castelo
+35|As Duas Torres
+36|O Salão das Colunas
+37|O Final

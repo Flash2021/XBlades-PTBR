@@ -1,0 +1,192 @@
+0|voice/tample_w_dialog_0|Keep running!  You cannot escape!|J 逃げ惑え！　逃しはせぬ！|R Тебе от меня не скрыться!|C v_white_lion_01
+1|voice/tample_w_dialog_1|I will teach you a lesson in manners!|J その態度 改めさせてやろう！|R Я должен проучить тебя!|C v_white_lion_02
+2|voice/tample_w_dialog_2|You do not understand what you've gotten into little girl.|J 事の重大さが分かっていないようだな 小娘|R Ты не понимаешь, во что ввязалась!|C v_white_lion_03
+3|voice/tample_w_dialog_3|You're starting to anger me!|J 私を怒らせたいのか！|R Ты начинаешь меня злить!|C v_white_lion_04
+4|voice/tample_w_dialog_4|Hahaha! You waste your breath child, I am immortal!|J 何をしても無駄だ！ 私は不死身なのだ！|R Все бессмысленно, тебе не победить меня!|C v_white_lion_05
+5|voice/tample_w_dialog_5|Nice...some sparks and noise...I've seen firecrackers that are more powerful.|J あら きれい・・・でも花火の方がまだマシね|R Столько шуму и пыли! И это все на что ты способен?!|C v_hero_01
+6|voice/tample_w_dialog_6|Whoever you are, you're standing in my way!|J 誰だか知らないけど 邪魔しないで！|R Кем бы ты ни был – ты стоишь на моем пути!|C v_hero_02
+7|voice/tample_w_dialog_7|Wow you sure can take a beating…|J なかなかしぶといわね|R Какой же ты толстокожий!|C v_hero_03
+8|voice/tample_w_dialog_8|You cannot even hope to obtain victory from this.|J 私を倒そうなど不可能なことだ|R |C v_white_lion_06
+9|voice/tample_w_dialog_9|Human pride must not be allowed to endure!|J 人間の誇りなど潰さねばならん！|R |C v_white_lion_07
+10|voice/tample_w_dialog_10|What mortal can dare stand against a god?|J 人間が神に挑もうというのか？|R |C v_white_lion_08
+11|voice/tample_w_dialog_11|Ha-ha-ha|J はははは！|R |C v_white_lion_09
+12|voice/tample_w_dialog_12|Whatever, you're all bark...er...meow and no bite!|J はいはい 弱い犬ほど・・・って犬じゃなくて猫か|R |C v_hero_37
+13|voice/tample_w_dialog_13|Hmm...the walking carpet has some moves.|J 歩く毛皮のくせに なかなかやるじゃない|R |C v_hero_38
+14|voice/tample_w_dialog_14|Have you had enough yet?|J もう懲りた？|R |C v_hero_39
+16|voice/tample_w_dialog_01_0|You soil this sacred place with your presence!|J なかなかだ だが 私の力を見くびるな|R Не нужно было тебе приходить сюда!|C v_white_lion_mix_01
+17|voice/tample_w_dialog_01_0S|Oops...  looks like I made a wrong turn back there.|J 少しは静かにしたら？|R Я могу уйти прямо сейчас…|C v_white_lion_mix_01
+18|voice/tample_w_dialog_01_0SS|It's unfortunate that you will die for this mistake.|J このような過ちで死ぬとは 不幸だな|R Сожалею. Но уже нельзя.|C v_white_lion_mix_01
+19|voice/tample_w_dialog_02_0|What are you, an oversized cat?|J あなたは何？　巨大な猫？|R Да кто же ты такой!|C v_white_lion_mix_02
+20|voice/tample_w_dialog_02_0S|How foolish to enter here without knowing what you are getting into.|J 事の重大さも知らずにここへ来るとは 愚かな奴よ|R Ты пришла сюда, не зная этого! Как глупо…|C v_white_lion_mix_02
+21|voice/tample_w_dialog_03_0|Alright furball, let's see what you can do.|J さあ 毛玉ちゃん 実力を見せてちょうだい|R Бьешь неплохо, но как ты движешься…|C v_white_lion_mix_03
+22|voice/tample_w_dialog_03_0S|You are quick to taunt but will you be quick to die?|J すぐに挑発するのは 死にたがりだからか？|R Твоя прыткость тебе не поможет!|C v_white_lion_mix_03
+23|voice/tample_w_dialog_04_0|It is reckless to fight something without knowing what it's truly capable of.|J 相手の力も知らずに戦いを挑むのは 無謀でしかない|R Нет смысла тягаться с силами, которые тебе неведомы!|C v_white_lion_mix_04
+24|voice/tample_w_dialog_04_0S|ZZZ...Are you still talking? Wake me up when you're done.|J なに まだしゃべってんの？　終わったら起こしてね|R Да, ты прав! Сдавайся!|C v_white_lion_mix_04
+25|voice/tample_w_dialog_04_0SS|You're arrogance will be your undoing.|J その傲慢さは身の破滅を呼ぶぞ|R Слишком самонадеянно!|C v_white_lion_mix_04
+26|voice/tample_w_dialog_05_0|Wow, for a giant lion, you think you would be better at this.|J へえ でっかいライオンなだけに こういうのは得意ってわけね|R Сколько ты еще надеешься продержаться? Сдаешься?|C v_white_lion_mix_05
+27|voice/tample_w_dialog_05_0S|Ahhherrr!  My ear! No...|J うがあ！　耳が！　ああ・・・|R Ты просто пытаешься меня заболтать! Ррр!!!|C v_white_lion_mix_05
+28|voice/tample_w_dialog_06_0|You fool! You doomed every creature on this planet.|J 愚か者が！　地上の全生物を危険にさらすとは|R Ты поставила под угрозу весь мир!|C v_white_lion_mix_06 Modified
+29|voice/tample_w_dialog_06_0S|I'm sure I can handle it.|J 何とかしてみせるわよ|R Я подумаю об этом после того, как мы с тобой закончим!|C v_white_lion_mix_06 Modified
+30|voice/tample_w_dialog_07_0|Only death awaits you!|J 死んでもらうしかないようだ！|R У тебя нет шансов!|C v_white_lion_mix_07 
+31|voice/tample_w_dialog_07_0S|Blah Blah Blah...Impending destruction...I'll just take my orb and get out of here.|J はいはい 迫りくる破滅ね オーブをいただいたらさっさと出ていくわ|R И не с такими справлялись, пугало!|C v_white_lion_mix_07
+32|voice/tample_w_dialog_08_0|How dare you come to this place?|J ここまで来るとはいい度胸だ|R |C v_white_lion_mix_08
+33|voice/tample_w_dialog_08_0S|Was that suppose to scare me?  Ha!  You'll have to try harder next time.|J あたしを脅してるつもり？　そんなんじゃ全然ビビらないわよ|R |C v_white_lion_mix_08
+34|voice/tample_w_dialog_08_0SS|You're childishness astonishes me!|J その幼稚さには驚くばかりだ|R |C v_white_lion_mix_08
+35|voice/tample_w_dialog_09_0|You don't know what you're doing!  Your recklessness can determine the fate of the entire world!|J 己の行動をわきまえよ！　その無謀さゆえ全世界の運命が変わるやも知れぬのだぞ！|R |C v_white_lion_mix_09
+36|voice/tample_w_dialog_09_0S|I can take care of myself.|J 余計なお世話よ|R |C v_white_lion_mix_09
+37|voice/tample_w_dialog_10_0|Nice attempt, little one, but don't understimate me.|J なかなかだ だが 私の力を見くびるな|R |C v_white_lion_mix_10
+38|voice/tample_w_dialog_10_0S|You talk too much, you know that?|J 少しは静かにしたら？|R |C v_white_lion_mix_10
+39|voice/tample_w_dialog_11_0|You ARE obstinate...|J 諦めの悪い奴よ・・・|R |C v_white_lion_mix_11
+40|voice/tample_w_dialog_11_0S|You think this is bad, you should see me when I really try.|J こんなもんじゃないわ 本気出したらもっとすごいわよ|R |C v_white_lion_mix_11
+41|voice/tample_w_dialog_11_0SS|Your insolence is astonishing.|J その傲慢さには驚くばかりだ|R |C v_white_lion_mix_11
+42|voice/tample_w_dialog_12_0|Now I wonder what you will say when I start to make you really angry?|J あなたを本気で怒らせたら どうなるのかしら？|R |C v_white_lion_mix_12
+43|voice/tample_w_dialog_12_0S|Pride goes before a fall!|J 過剰な自信は命取りになるぞ！|R |C v_white_lion_mix_12
+44|voice/tample_w_dialog_13_0|Why do you put the world at risk?  Wealth? Power? Fame?|J なんのために世界を危険にさらす？　富か？　権力か？　名声か？|R |C v_white_lion_mix_13
+45|voice/tample_w_dialog_13_0S|I do not need to explain myself to you.|J あなたには関係ないことよ|R |C v_white_lion_mix_13
+46|voice/tample_w_dialog_14_0|You deal with powers you cannot control. Where is your conscience?|J その力はそなたに制御しきれぬ　よく考えるのだ|R |C v_white_lion_mix_14
+47|voice/tample_w_dialog_14_0S|Oh, don't you worry about that.|J ふん 余計なお世話よ|R |C v_white_lion_mix_14
+49|voice/pl_level5_dialog_0|You vermin!|J この害虫め！|R Жалкий человек!|C v_black_lion_01
+50|voice/pl_level5_dialog_1|Fiithy mortal!|J 汚らわしき人間め！|R Жалкие людишки!|C v_black_lion_02
+51|voice/pl_level5_dialog_2|Ha-ha-ha!|J はははは！|R Ха-ха-ха!|C v_black_lion_03
+52|voice/pl_level5_dialog_3|You can't destroy me!|J 我を倒せるものか！|R Меня нельзя уничтожить!|C v_black_lion_04
+53|voice/pl_level5_dialog_4|You humans live for only a few miserable moments, while I hold eternity in my hands! Why are you resisting the inevitable?|J 貴様ら人間はあわれなひと時を生きるのみ 我が命は永遠だ なぜ宿命に逆らう？|R Вы, люди, и так живете жалкие мгновения по сравнению с вечностью, которая в моем распоряжении! Зачем же противиться неизбежному!|C v_black_lion_06
+54|voice/pl_level5_dialog_5|You are running blind girl! Your determination is pointless.|J 闇雲に動きおって！　無駄なあがきに過ぎぬ！|R Какое усердие! Да это просто смешно! Ха-ха!|C v_black_lion_07
+55|voice/pl_level5_dialog_6|I won't stop until you're lifeless at my feet!|J 貴様がこの足元に倒れ伏すまで戦おう！|R Я от тебя не отстану!|C v_hero_04
+56|voice/pl_level5_dialog_7|Don't even try!|J ムダよ！|R И не думай об этом!|C v_hero_05
+57|voice/pl_level5_dialog_8|How pathetic...Are you actually trying to hide behind that swarm of insects?|J 情けない奴ね そんな虫の群れに隠れようとしてるわけ？|R Пытаешься укрыться от меня за стайкой мелких насекомых?|C v_hero_06_01 Modified
+58|voice/pl_level5_dialog_9|Are you still trying to hide behind that swarm of insects?|J その虫の群れに隠れようってわけ？|R Пытаешься укрыться от меня за стайкой мелких насекомых?|C v_hero_06_01 Modified
+59|voice/pl_level5_dialog_10|I wonder what your head would look like over my fireplace.|J 暖炉の上にあんたの首を飾るってのはどうかしら|R Из тебя выйдет неплохое чучело!|C v_hero_07
+60|voice/pl_level5_dialog_11|Do you know what sets us apart?  I love my job.|J あたしはこの仕事が好きなの あんたとは違うわ！|R Знаешь, какая между нами разница? Я люблю свою работу!|C v_hero_08 Modified
+61|voice/pl_level5_dialog_12|Cleaning up the world for a living...so worth it.|J 生者の世界を一掃する・・・意義あることよ|R Ах! Как же я люблю свою работу!|C v_hero_09
+62|voice/pl_level5_dialog_13|Say farewell to your miserable life!|J 惨めな命に別れを告げよ！|R |C v_black_lion_21
+63|voice/pl_level5_dialog_14|It was a stupid idea, child, to stand up against something more powerful than you.|J 愚かな考えよ 己より強き者に立ち向かおうとは|R |C v_black_lion_22
+64|=voice:51
+65|voice/pl_level5_dialog_16|Your powers are growing weak, give in.|J 弱ってきたようだな　諦めろ|R |C v_black_lion_24
+66|voice/pl_level5_dialog_17|You would make a pretty fur coat!|J いい毛皮のコートが作れそうね|R |C v_hero_40
+67|voice/pl_level5_dialog_18|You want me to give you a moment to catch your breath!|J 呼吸を調える時間をあげようか？|R |C v_hero_41
+68|voice/pl_level5_dialog_19|Running away are we?  That's not very god-like.|J 逃げるの？　神様らしくもない|R |C v_hero_42
+70|voice/pl_level5_dialog_01_0|Hmm...I'm impressed.  I wonder where a frail thing like yourself learned moves like these.|J ・・・やるな　貴様のような弱き者が どこでそれほどの技を覚えた？|R Недурно… Кто научил тебя всему этому?|C v_black_lion_mix_01 Modified
+71|voice/pl_level5_dialog_01_0S|You don't know him.|J 秘密よ|R Ты с ним явно незнаком!|C v_black_lion_mix_01 Modified
+72|voice/pl_level5_dialog_01_0SS|Filthy mortal! I will be laughing over your crumpled body soon enough!|J 卑しき人間め！　その身体粉々にして あざけり笑ってやろうぞ！|R Жалкий человек! Посмотрим, кто будет смеяться последним!|C v_black_lion_mix_01
+73|voice/pl_level5_dialog_02_0|You look oddly familiar. Do you have any siblings?|J どこかで見たことあるような・・・兄弟とかいる？|R Я тут уже разобралась с одним таким же, он что, твой родственник?|C v_black_lion_mix_02 Modified
+74|voice/pl_level5_dialog_02_0S|Ha, he was not even worthy of recognition.  My power is far superior to his!|J あやつなど取るに足らぬ存在　我が力はあやつをはるかにしのぐ！|R Не обольщайся! Этот презренный даже недостоин биться со мной!|C v_black_lion_mix_02
+75|voice/pl_level5_dialog_02_0SS|Well at least he was nicer than you are...|J でも彼の方が紳士だったわ|R Странно, он показался мне поприличней тебя…|C v_black_lion_mix_02
+76|voice/pl_level5_dialog_03_0|What? No "funny" comment for me?|J 我に対するたわ言はないのか？|R Ха-ха! Ну что, как тебя это нравится?|C v_black_lion_mix_03
+77|voice/pl_level5_dialog_03_0S|I could but I think I'm going to prefer just destroying you instead.|J それもいいけど このままあんたを倒す方が楽しいじゃない|R Потерпи, я только разминаюсь!|C v_black_lion_mix_03
+78|voice/pl_level5_dialog_04_0|Hmm...you really should take some anger management classes.|J その血の気の多さ 何とかしてもらった方がいいよ|R Ты совершенно не умеешь контролировать свои эмоции!….|C v_black_lion_mix_04
+79|voice/pl_level5_dialog_04_0S|NOOOOOO!!!!|J やめろおおお！|R Ар-р!!!|C v_black_lion_mix_04
+80|voice/pl_level5_dialog_05_0|You are a cheeky little thing.|J 生意気な小娘だ|R |C v_black_lion_mix_09
+81|voice/pl_level5_dialog_05_0S|Not a very imaginative start of a conversation.|J ずいぶんと手垢のついた台詞ね|R |C v_black_lion_mix_09
+82|voice/pl_level5_dialog_05_0SS|But it will be your last one!|J 貴様が聞く最後の言葉だ！|R |C v_black_lion_mix_09
+83|voice/pl_level5_dialog_06_0|This seems so familiar.  Have we met before?|J 前にどこかで会ったことがあるか？|R |C v_black_lion_mix_10
+84|voice/pl_level5_dialog_06_0S|Trust me, if we had you would have remembered it.|J もしそうなら その口 利けないはずよ|R |C v_black_lion_mix_10
+85|voice/pl_level5_dialog_06_0SS|Ha! I would've remembered this unique "humor".|J ふはは！　面白い娘だ|R |C v_black_lion_mix_10
+86|voice/pl_level5_dialog_07_0|You stand no chance!|J 貴様に勝ち目はない！|R |C v_black_lion_mix_11
+87|voice/pl_level5_dialog_07_0S|Do you keep talking to distract yourself from losing or what?|J 強がっちゃって　負けを認めたくないんでしょ？|R |C v_black_lion_mix_11
+88|voice/pl_level5_dialog_08_0|Impressive.  Most impressive.  You are stronger than I first imagined.|J いいぞ これはいい 予想以上の強さだ|R |C v_black_lion_mix_12
+89|voice/pl_level5_dialog_08_0S|You'll find that I am more than meets the eye.|J 見た目で強さは分からないって教えてあげる|R |C v_black_lion_mix_12
+91|voice/dark_temple_dialog_0|Are you trembling? How pathetic...|J 震えているのか？　惨めな・・・|R Трепещи человек!|C v_black_lion_08
+92|voice/dark_temple_dialog_1|Humans place far too much value on their insignificant lives.  That is why you are weak!|J 人間はその卑しき命を重んじすぎるゆえに弱いのだ！|R Вы, люди, слишком цените свою ничтожную жизнь! Поэтому вы слабы!|C v_black_lion_09 Modified
+93|voice/dark_temple_dialog_2|Your resistance is in vain.|J いかなる抵抗も無駄だ|R Сопротивление бесполезно! |C v_black_lion_10
+94|voice/dark_temple_dialog_3|Your death will be excruciating, and Illl savor every second.|J 貴様はまもなく死ぬ　その瞬間を楽しませてもらおう|R Твоя смерть будет мучительной!|C v_black_lion_11
+95|voice/dark_temple_dialog_4|The longer you hold out, the more painful your death will be.  Just end your suffering now.|J 抵抗するほど死は苦痛をともなう　さっさと楽になるのだ|R Чем усердней будешь стараться, тем больней тебе будет!|C v_black_lion_12
+96|voice/dark_temple_dialog_5|Cheap tricks for a weak mortal..haha!|J 弱き人間のひ弱な技よ|R Ты что, пытаешься меня этим напугать? Ха-ха!|C v_black_lion_13
+97|voice/dark_temple_dialog_6|Just stop complaining, come over here and die!|J ブツブツ言わずにかかっておいでよ！|R Хватит юлить! Дерись как мужчина! |C v_hero_10
+98|voice/dark_temple_dialog_7|I love happy endings.|J ハッピーエンドは最高よね|R Тебе конец!|C v_hero_11
+99|voice/dark_temple_dialog_8|I've toyed with you long enough.  Now I will show you my true power.|J お遊びはこれまでだ 真の力を見せてくれよう|R |C v_black_lion_25
+100|voice/dark_temple_dialog_9|Do your parents know what you're doing here?|J ここで何をしているか 貴様の親は知っているのか？|R |C v_black_lion_26
+101|voice/dark_temple_dialog_10|Playing with you is all too easy...|J 貴様との遊戯は楽なものだ・・・|R |C v_black_lion_27
+102|=voice:11
+103|voice/dark_temple_dialog_12|You really think that I am afraid of you?|J あんたにビビってるとでも思ってんの？|R |C v_hero_43
+104|voice/dark_temple_dialog_13|What are you trying to tell me, huh?|J いったい何が言いたいわけ？|R |C v_hero_44
+106|voice/mega_gate_ev_dialog_0|I can hear your nervous heart beating all the way over here!|J 貴様の震える鼓動がここまで聞こえてくるぞ！|R Я слышу, как трепещет твое сердце! |C v_black_lion_14
+107|voice/mega_gate_ev_dialog_1|This time, there'll be no mercy!|J 今度は容赦せんぞ！|R В этот раз пощады не будет!|C v_black_lion_15
+108|voice/mega_gate_ev_dialog_2|Nothing will save you...you are doomed!|J 助かる道はない・・・ここで終わりだ！|R Ничто тебе не поможет!|C v_black_lion_16
+109|voice/mega_gate_ev_dialog_3|You cannot defeat me.|J 貴様に我は倒せぬ|R Ты не победишь!|C v_black_lion_17
+110|voice/mega_gate_ev_dialog_4|My time of victory is at hand!|J 我の勝利は目前だ！|R Мой триумф близится!|C v_black_lion_18
+111|voice/mega_gate_ev_dialog_5|Come on...is that all you got?|J どうした・・・それで全力か？|R Давай же! Разозлись по-настоящему!|C v_black_lion_19
+112|voice/mega_gate_ev_dialog_6|Your silly weapons have no use in this battle!|J 貴様の武器などここでは何の役にもたたぬ！|R Сталью меня не возьмешь!|C v_black_lion_20
+113|voice/mega_gate_ev_dialog_7|You won't escape me this time!|J 今度は逃がさないよ！|R Попробуй только еще раз сбежать!|C v_hero_12
+114|voice/mega_gate_ev_dialog_8|Really? Is that the best you can do?|J え？　それがあんたの本気？|R И это все на что ты способен?!|C v_hero_13
+115|voice/mega_gate_ev_dialog_9|All you old tricks are useless.  Learn something new or die!  Actually just die!|J 同じ手は通用しない　新しい技がなきゃ死んじゃうよ　っていうか死んじゃえ！|R Чтобы победить, тебе придется придумать что-нибудь новенькое!|C v_hero_14
+116|voice/mega_gate_ev_dialog_10|You'!l be nothing but a corpse on the ground in a moment.|J 地面に転がるただの屍にしてやる|R Ты скоро выбьешься из сил! Твоя злость тебя изматывает!|C v_hero_15
+117|voice/mega_gate_ev_dialog_11|Now it is you who will fear me!|J 今度はあんたをビビらせてあげる！|R Бойся меня!|C v_hero_16
+118|voice/mega_gate_ev_dialog_12|Do you really want to live for all eternity?  Sounds boring...|J 本気で永遠に生きたいの？　退屈だよ きっと・・・|R Ты действительно собирался жить вечно?|C v_hero_17
+119|voice/mega_gate_ev_dialog_13|Everybody has a weakspot -- including you!|J 誰にでも弱点はある あんたにもね！|R У каждого есть слабое место! И у тебя должно быть!|C v_hero_18
+120|voice/mega_gate_ev_dialog_14|Is that your heart beating so loudly?|J この大きな音は貴様の心臓か？|R |C v_black_lion_29
+121|voice/mega_gate_ev_dialog_15|Come on, do that cute jumping for me!  MUHAHAHA|J さあ いつものように飛び跳ねてみよ！|R |C v_black_lion_30
+122|voice/mega_gate_ev_dialog_16|Nobody can help you now!|J 貴様に味方はもういない！|R |C v_black_lion_31
+123|voice/mega_gate_ev_dialog_17|You are not as strong you think you are.|J あんた 自分で思ってるほど強くないよ|R |C v_hero_45
+124|voice/mega_gate_ev_dialog_18|Others have understimated me before, and they met the same fate you're about to.|J あたしをナメてかかった奴は皆同じ運命をたどった　あんたも仲間入りね！|R |C v_hero_46
+126|voice/mega_gate_ev_dialog_01_0|You're wasting my time!|J 我の邪魔をするな！|R Ты! Просто тратишь мое время!|C v_black_lion_mix_05
+127|voice/mega_gate_ev_dialog_01_0S|My apologies.  I'll try to be more efficient in your destruction.|J あら失礼 あんたを手伝ってるつもりだったんだけど|R Ты же вроде вечен, забыл? Или язык уже заплетается?|C v_black_lion_mix_05
+128|voice/mega_gate_ev_dialog_01_0SS|ARRGHH!!!|J うぐぁぁぁぁ！|R Ррр!....|C v_black_lion_mix_05
+129|voice/mega_gate_ev_dialog_02_0|When will you realize that fighting me is useless?|J 無駄な戦いだと いつになったら気付くのだ|R Когда же ты поймешь, что эта битва бессмысленна!|C v_black_lion_mix_06
+130|voice/mega_gate_ev_dialog_02_0S|\nYou know the saying...wait...well I forgot it but I know it had to do with killing a cat.|J ことわざにもあるでしょ・・・猫は殺してもどうのこうのってやつ|R Даже у кошки количество жизней ограничено! А куда тебе до нее!|C v_black_lion_mix_06 Modified
+131|voice/mega_gate_ev_dialog_03_0|Stop whining. I've seen humans with more courage...|J うるさいわね 勇ましい人間だっているのよ・・・|R Ты больше многих людей боишься смерти!|C v_black_lion_mix_07
+132|voice/mega_gate_ev_dialog_03_0S|Fear? Fear? I fear nothing!|J 恐れ？　我に恐れなどない！|R Я ничего не боюсь!|C v_black_lion_mix_07
+133|voice/mega_gate_ev_dialog_03_0SS|If that's true why don't you come over her and show me.|J じゃあ こっちに来て証明して見せたら？|R Что же ты тогда так яростно защищаешься?|C v_black_lion_mix_07
+134|voice/mega_gate_ev_dialog_04_0|Okay little kitty- give up yet?|J さあ子猫ちゃん もう降参かな？|R Ну что, сдаешься наконец?|C v_black_lion_mix_08
+135|voice/mega_gate_ev_dialog_04_0S|Your time for childish words has come to an end little girl.|J その乳臭い台詞を吐くのもこれで最期だ|R Аррр!… Терпеть не могу твои шуточки, жалкий человечешко! Но я больше не намерен с тобой играть!|C v_black_lion_mix_08 Modified
+136|voice/mega_gate_ev_dialog_05_0|I have had enough of you...|J 貴様と遊ぶのも終わりだ！|R |C v_black_lion_mix_13
+137|voice/mega_gate_ev_dialog_05_0S|Well, seems like you can't get rid of me, although you try hard.|J つまり どれだけ頑張ってもあたしを倒せないってわけだ|R |C v_black_lion_mix_13
+138|voice/mega_gate_ev_dialog_05_0SS|Arrr!|J うぐぁぁぁ！|R |C v_black_lion_mix_13
+139|voice/mega_gate_ev_dialog_06_0|Your efforts are so pathetic!|J ムダな努力ばかりね！|R |C v_black_lion_mix_14
+140|voice/mega_gate_ev_dialog_06_0S|Wishful thinking, sweetheart.|J 貴様の勝手な想像に過ぎん|R |C v_black_lion_mix_14
+141|voice/mega_gate_ev_dialog_07_0|You know the end is near, I can sense your fear.|J そろそろ終わりね　 あんたの恐怖が伝わってくる|R |C v_black_lion_mix_15
+142|voice/mega_gate_ev_dialog_07_0S|That's ridiculous...|J 何を馬鹿な・・・|R |C v_black_lion_mix_15
+143|voice/mega_gate_ev_dialog_07_0SS|You can't fool me!|J ごまかしても無駄よ！|R |C v_black_lion_mix_15
+144|voice/mega_gate_ev_dialog_08_0|This time I won't let you run away!|J 今度こそ逃がさないから！|R |C v_black_lion_mix_16
+145|voice/mega_gate_ev_dialog_08_0S|You miserable human!|J 浅ましき人間め！|R |C v_black_lion_mix_16
+147|voice/mega_gate_zl_dialog_0|You can't win!|J お前は勝てぬ！|R Тебе не победить!|C v_dark_friend_01
+148|voice/mega_gate_zl_dialog_1|Destroy!|J 破壊せよ！|R Разрушение!..|C v_dark_friend_02
+149|voice/mega_gate_zl_dialog_2|Annihilate!|J 滅ぼせ！|R Я несу разрушение!|C v_dark_friend_03
+150|voice/mega_gate_zl_dialog_3|\nI will destroy all that you know!|J お前の全てを破壊する！|R Мир должен быть уничтожен!|C v_dark_friend_04
+151|voice/mega_gate_zl_dialog_4|I - AM - SO - POWERFULULLLL! Nothing can stop me!|J 我の力は無限だ！　誰にも止められぬ！|R Ничто меня не остановит!|C v_dark_friend_05
+152|voice/mega_gate_zl_dialog_5|Flames will engulf your world! You can't stop it!|J 炎が世界を包む！　止めるすべはない！|R Мир будет пылать огнем! Ты ничего не сможешь сделать!|C v_dark_friend_06
+153|voice/mega_gate_zl_dialog_6|Join me or  be destroyed!|J 共に来い さもなくば殺す！|R Присоединяйся ко мне!|C v_dark_friend_07
+154|voice/mega_gate_zl_dialog_7|Come on snap out of it.|J ダメ しっかりして|R Возьми же себя в руки! |C v_hero_19
+155|voice/mega_gate_zl_dialog_8|Wake up and stop fighting me! We're friends, remember?|J 目を覚まして 戦いをやめて！　あたしたち友達でしょう？|R Очнись! Ну же!|C v_hero_20
+156|voice/mega_gate_zl_dialog_9|I can't see you through what you have become...But I know, somehow, you can still hear me in there.|J 本当のあんたが見えない・・・でもきっと 心の中であたしの声を聞いてるはず|R Я просто не узнаю тебя!|C v_hero_21
+157|voice/mega_gate_zl_dialog_10|\nPlease! You must fight the darkness! Do it...for me!|J お願い！　闇と戦って！　あたしの・・・ために！|R Тьма владеет тобой! Борись с ней, а не со мной!|C v_hero_22
+158|voice/mega_gate_zl_dialog_11|Think about what you're doing! This is madness!|J 何してるか分かってるの？！　おかしいよ！|R Подумай над тем, что ты делаешь! Это безумие!|C v_hero_23
+159|voice/mega_gate_zl_dialog_12|Don't you see what you have become?|J 自分がどうなったか分かってる？|R Разве ты не видишь, что превратился в чудовище!|C v_hero_24
+160|voice/mega_gate_zl_dialog_13|Please don't make me destroy you.  I don't want to make that choice!|J あんたを傷つけたくない　そんな決断・・・したくないよ|R Не заставляй меня делать выбор! Он будет не в твою пользу!|C v_hero_25
+161|voice/mega_gate_zl_dialog_14|\nBy destroying the world, you are destroying yourself as well.|J 世界を壊せば 自分も破滅するんだよ|R Уничтожив мир, ты уничтожишь себя!|C v_hero_26
+162|voice/mega_gate_zl_dialog_15|Can't you see the beauty of destruction?|J 滅びる物の美くしさを理解できぬか？|R |C v_dark_friend_20
+163|voice/mega_gate_zl_dialog_16|There is no use fighting me!|J この戦いに何の意味がある！|R |C v_dark_friend_21
+164|voice/mega_gate_zl_dialog_17|It's the end of the world as you know it...|J これが お前の知る世界の終わり・・・|R |C v_dark_friend_22
+165|voice/mega_gate_zl_dialog_18|Don't you understand what needs to be done?|J 今なさねばならぬことが 分からぬのか？|R |C v_dark_friend_23
+166|voice/mega_gate_zl_dialog_19|This is insane!  Can't you remember who you once were?|J なんでこんなこと！　本当の自分を思い出せないの？|R |C v_hero_47
+167|voice/mega_gate_zl_dialog_20|I thought we were friends...|J 友達だと思ってたのに・・・|R |C v_hero_48
+168|voice/mega_gate_zl_dialog_21|This is going nowhere fast.  Can't you see that?|J こんなこと無駄だって分からないの？|R |C v_hero_49
+169|voice/mega_gate_zl_dialog_22|I know this darkness has power over you but I know you can break free of it.|J 確かにあんたは闇に支配されてる　でもそれは自分で断ち切れるんだよ|R |C v_hero_50
+171|voice/gotik_dialog_0|You cannot win! With every passing moment my power increases!|J お前は勝てぬ！　我が力は止まることなく増えてゆく！|R Тебе не победить больше! С каждой секундой моя сила растет!|C v_dark_friend_08
+172|voice/gotik_dialog_1|YES!!! Your despair gives me strength. MUHAHAHAH!|J いいぞ！　お前の絶望が我に力を与える ふははははは！|R Твое отчаяние придает мне сил!|C v_dark_friend_09
+173|voice/gotik_dialog_2|I'll destroy everything!|J 全てを破壊する！|R Я положу конец всякой двойственности!|C v_dark_friend_10
+174|voice/gotik_dialog_3|When I am finished, Good and Evil will cease to exist!|J 全てが終わりしとき 善も悪もその意味を失う！|R Я уничтожу и доброе и злое! Я уничтожу все!|C v_dark_friend_11
+175|voice/gotik_dialog_4|I am the solution to every problem in this decaying and pointless world!|J 我こそが 腐敗と虚構に満ちたこの世界の問題に対する答えとなるのだ！|R Я – решение всех проблем этого дряхлого мира!|C v_dark_friend_12
+176|voice/gotik_dialog_5|The world will thank me for ending their miseries.|J 世界は この惨状を終わらせた我に感謝するであろう|R Мир будет мне благодарен!|C v_dark_friend_13
+177|voice/gotik_dialog_6|Drop to your knees and admit your defeat!|J ひざまづき 敗北を認めるのだ！|R Пади к ногам моим! Признай свое поражение!|C v_dark_friend_14
+178|voice/gotik_dialog_7|Get on your knees...it's time for you to obey.|J ひざまづき 我に従うのだ|R На колени! Повинуйся мне!|C v_dark_friend_15
+179|voice/gotik_dialog_8|I'll never die! I'm the ultimate solution.|J 我は滅びん！　我こそが救世主なのだ！|R Я не иду на компромиссы! Я – ответ на все вопросы! Я – настоящая власть и сила! Я!|C v_dark_friend_16
+180|voice/gotik_dialog_9|I will break you!|J 打ち負かしてくれる！|R Сокрушу!|C v_dark_friend_17
+181|voice/gotik_dialog_10|I will destroy you!|J 滅びるがよい！|R Уничтожу!|C v_dark_friend_18
+182|voice/gotik_dialog_11|I will END you!|J 貴様の最期だ！|R Испепелю! |C v_dark_friend_19
+183|voice/gotik_dialog_12|This is madness!|J こんなの狂ってる！|R Это самоубийство!|C v_hero_27
+184|voice/gotik_dialog_13|Fighting the world?  Is there anything more absurd?|J 世界と戦う？　そんなの馬鹿げてるよ！|R Бросить вызов миру… Что может быть глупее! Подумай!|C v_hero_28
+185|voice/gotik_dialog_14|You are insane!|J あんた イカれてるわ！|R Это просто… безумие какое-то! |C v_hero_29
+186|voice/gotik_dialog_15|By the gods! What is that?|J きゃあ！　なに今の？|R Да что же это!…|C v_hero_30
+187|voice/gotik_dialog_16|Stop! I don't want to destroy you but I will.|J やめて！　もしやめてくれないのなら・・・|R Я не хочу сражаться с тобой! Ты вынуждаешь меня!|C v_hero_31
+188|voice/gotik_dialog_17|Stop this! Please!|J やめて！　お願い！|R Остановись!|C v_hero_32
+189|voice/gotik_dialog_18|Stop it!  No matter who wins, we both lose!|J やめて！　どっちが勝っても 私たちの負けよ！|R Остановись же! Нам обоим будет только хуже!|C v_hero_33
+190|voice/gotik_dialog_19|Don't you remember who you once were?  Please you must try to stop this!|J 本当の自分を覚えてないの？　お願いだからこんなことやめて！|R Ты не владеешь собой! Вспомни, кем ты был раньше!|C v_hero_34
+191|voice/gotik_dialog_20|You're a slave of the Dark!  Why can't you understand that?|J 闇の憑かれているのよ！　なんで分からないの？|R Ты стал рабом тьмы! Пойми же это!|C v_hero_35
+192|voice/gotik_dialog_21|What can I do to make you come to your senses?|J どうすれば元に戻すことができるの？|R Что же мне сделать, чтобы ты образумился!|C v_hero_36
+193|voice/gotik_dialog_22|Look at me and the future I can bring forth.|J 我に習い 良き未来を作るのだ|R |C v_dark_friend_24
+194|voice/gotik_dialog_23|What a glorious futre I will create!|J 栄光の未来を創造して見せよう！|R |C v_dark_friend_25
+195|voice/gotik_dialog_24|Give in to your destiny!|J さだめに従え！|R |C v_dark_friend_26
+196|voice/gotik_dialog_25|Isn't great?  Good and Evil won't exist anymore.|J 素晴らしいぞ もはや善も悪も存在しないのだ|R |C v_dark_friend_27
+197|voice/gotik_dialog_26|Tell me how I can help you.|J あんたを救う方法を教えて|R |C v_hero_51
+198|voice/gotik_dialog_27|Can't you see that you're nothing but a tool of darkness?|J あんたは闇に操られているだけなんだよ？|R |C v_hero_52
+199|voice/gotik_dialog_28|We were once friends. Look inside yourself and you'll remember.|J 私たち友達だったじゃん 心と向き合って 自分を思い出して|R |C v_hero_53

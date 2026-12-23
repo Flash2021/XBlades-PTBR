@@ -1,0 +1,6 @@
+0|O pergaminho antigo pode ser usado para reduzir o preço de habilidades e magias.
+1|Novos itens disponíveis
+2|Traje blindado: aumenta a proteção de Ayumi
+3|Fragmentos para a próxima melhoria de tiro: %d
+4|Fragmentos para a próxima melhoria corpo a corpo: %d
+5|Fragmentos para a próxima melhoria de ataque aéreo: %d

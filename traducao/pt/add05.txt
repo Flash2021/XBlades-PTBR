@@ -1,0 +1,6 @@
+0|Traje padrão
+1|O traje básico. Não tem nenhum efeito especial, mas é estiloso, né?
+2|Traje de regeneração
+3|Um traje que me dá energia. Eu adoro esta roupa! Vestir algo bonito também levanta o astral, né?
+4|Traje blindado
+5|Com este equipamento, os ataques dos monstros nem fazem cócegas. Perfeito para quando eu perco a cabeça e quero sair quebrando tudo!

@@ -1,0 +1,18 @@
+0|FÁCIL
+1|Fácil
+2|Sempre correr
+3|Correr
+4|Volume das vozes
+6|Qualidade das texturas
+7|alta
+8|média
+9|baixa
+11|HDR
+12|Sim
+13|Não
+15|É preciso reiniciar o jogo para aplicar as alterações.
+17|Mapa
+19|O pergaminho antigo será usado!
+21|Este monstro só sofre dano com a Melhoria de Tiro no Nível 3.
+22|Nova habilidade aprendida:
+23|Estes monstros só podem ser feridos com

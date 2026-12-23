@@ -1,0 +1,124 @@
+0|Eu sou uma caçadora de tesouros...
+1|...e das boas, sem querer me gabar.
+2|Já viajei o mundo inteiro em busca de tesouros...
+3|...e encontrei riquezas que ninguém consegue imaginar.
+4|Aliás, eu não faço dupla com ninguém.
+5|Não preciso de parceiro.
+6|Hunf! Dividir o tesouro? Nem pensar.
+7|Há um ano, eu encontrei um mapa.
+8|Era de umas ruínas, e estava em um manuscrito antigo em frangalhos. Mais uma cidade antiga e deserta, desmoronando com o tempo.
+9|Mas, segundo a lenda, nas ruínas dorme um artefato de poder incrível.
+10|Séculos atrás, um deus soprou nele todo o poder que tinha.
+11|O manuscrito não explicava por que ele fez isso.
+12|Mas aposto que esse deus estava exausto e queria descansar...
+13|...ou então precisava esconder o próprio poder.
+14|Seja qual for o motivo, eu só vim buscar esse tesouro.
+15|Se a lenda for verdade, vou ter achado um tesouro além da imaginação.
+16|E, se for só uma velharia, eu vendo por um bom preço.
+18|Não se mexa!
+19|Ninguém pode tocar no artefato!
+20|Como você encontrou este templo?
+21|Por que ainda há alguém vivo que conheça o caminho até aqui?
+22|Um humano não suporta o poder do artefato.
+23|Vá embora, se tem amor à vida.
+24|Eu me recuso!
+25|Custei tanto para chegar até aqui. Voltar agora? Nem pensar!
+26|Não faça isso!
+27|Parece que não há escolha: você terá que morrer.
+29|Você está bem?
+30|Que magia foi essa?
+31|Magia da Luz.
+32|Magia da Luz?
+33|Dizem que um artefato poderoso, com o poder da Luz...
+34|...dorme em uma montanha aqui perto.
+35|Hã? Um artefato da Luz?
+36|Se é tão poderoso, talvez possa até desfazer a maldição...
+37|Maldição? Você foi amaldiçoada?
+38|Parece que sim...
+39|Ando com um azar daqueles ultimamente.
+40|Isso é sério!
+41|Nesse caso...
+42|Fuja! Rápido!
+44|Fuja!
+45|Isto não é assunto para você.
+46|Fuja!
+47|Hunf! Pode falar à vontade!
+48|Então você escapou daquela armadilha...
+49|...mas só graças a este sujeito inconveniente.
+50|Muito bem! Não me faltam outros meios de matar um humano!
+51|Isso!
+52|Perfeito!
+53|Liberte a sua fúria!
+54|Conduza a si mesma à ruína!
+55|Ha, ha, ha!
+56|O poder das Trevas...
+57|Que lástima...
+58|Parece que terei de acabar com você com as minhas próprias mãos.
+60|A-há!
+61|Trema diante do seu fim!
+62|A Luz supera as Trevas!
+63|Agora é o fim dele!
+64|Espere!
+66|Ooh!
+67|Suportei séculos de tormento...
+68|...e o meu poder voltou para as minhas mãos!
+69|Mas quem foi que me salvou?
+70|Um reles humano!
+71|Ha, ha, ha...
+72|Seu bobo!
+73|Se achou que tinha vencido, está muito enganado.
+74|Da outra vez, você fugiu feito um cachorrinho derrotado.
+75|Vamos acabar com isso aqui e agora!
+77|Não!
+78|Acorde.
+79|Acorde!
+80|Não se aproxime!
+81|O que foi?
+82|Eu derrotei o inimigo...
+83|...e a maldição se desfez.
+84|Acabou.
+85|Eu venci!
+86|Você...
+87|O que foi que você fez?
+88|Fique longe de mim!
+89|Você diz que está tudo acabado...
+90|...sem nem entender...
+91|...o que você fez.
+92|É verdade que você se livrou do poder das Trevas.
+93|Mas o que acha que aconteceu com esse poder?
+94|Que ele sumiu com o vento?
+95|Não!
+96|Escute... Calma...
+97|Nós dois podemos dar um jeito nisso...
+98|É impossível! O poder deve ter ido para algum lugar!
+99|Suma daqui!
+100|Que você sofra!
+102|Você ainda está vivo?
+103|Quantas vezes eu tenho que te derrotar?
+104|Não que eu não goste de brincar...
+105|...mas tudo tem limite.
+106|Hunf...
+107|Você não é a primeira inimiga insistente que enfrento.
+108|Até hoje, muitos me desafiaram...
+109|...mas agora todos são meus servos! Ha, ha, ha!
+110|Que vergonha, não conseguir vencer sozinho.
+111|Bons ajudantes são difíceis de achar, mas eu não vou te ajudar.
+112|Então será um duelo, um contra um.
+113|Pois já não há mais ninguém para ajudar você.
+115|É a maldição!
+116|Ela voltou!
+117|Cadê a sua magia da Luz?
+118|As Trevas...
+119|As Trevas superam de longe a Luz...
+120|Em breve, o mundo cairá nas Trevas...
+122|Ninguém pode me deter!
+123|Ninguém pode deter as Trevas!
+124|Mas eu...
+125|...não vou desistir.
+126|As Trevas repelem até a morte!
+127|Será mesmo?
+128|Então tente!
+130|Se...
+131|Se o tempo voltasse...
+132|Eu procuraria outro jeito...
+133|Eu escolheria um caminho diferente...

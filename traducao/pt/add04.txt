@@ -1,0 +1,10 @@
+0|Salão Subterrâneo
+1|Masmorra
+2|Passagem Mortal
+3|Passagem Mortal (entardecer)
+4|Lâminas da Morte
+5|Lâminas da Morte (entardecer)
+7|Estrada Serpenteante
+8|Ilhas do Céu
+9|Templo no Céu
+11|Use Avançar ou Avançar+Pular para desviar das lâminas.

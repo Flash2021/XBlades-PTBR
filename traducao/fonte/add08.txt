@@ -1,0 +1,6 @@
+0|scroll_hint|The ancient scroll can be used to reduce the price of skills/magic.|J 古の巻物を使えば、\tスキルや\t魔法の会得に必要な\tソウルの消費量が\t減少する。
+1|shop_notification_item|New items available|J 新規アイテムが\t利用可能になりました
+2|suit_collected|Armored costume – improves Ayumi's protection|J 武装コスチューム - アユミの防御力を高める
+3|bonus/levelup_header_next0|Parts needed for next shooting upgrade: %d|J 射撃アップグレードに必要なかけら：%d
+4|bonus/levelup_header_next1|Parts needed for next melee upgrade: %d|J 近接攻撃アップグレードに必要なかけら：%d
+5|bonus/levelup_header_next2|Parts needed for next airstrike upgrade: %d|J ジャンプ攻撃アップグレードに必要なかけら：%d

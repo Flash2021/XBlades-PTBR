@@ -1,0 +1,120 @@
+0|X-Blades (Configurações)
+1|Fechar
+3|mínima
+7|máxima
+8|personalizada
+14|Não
+19|Configurações
+20|Atualizações
+22|Configurações principais
+23|Resolução
+24|Em janela
+25|Gama
+26|Qualidade gráfica
+28|Configurações de som
+29|Desmarque para desligar o som
+30|Som
+31|Desmarque para desativar os efeitos especiais de som surround
+32|Efeitos surround
+35|Configurações avançadas
+36|Antisserrilhamento
+37|Em placas de vídeo antigas, é recomendado desativar o antisserrilhamento.
+38|Anisotropia
+39|Em placas de vídeo antigas, é recomendado desativar a anisotropia.
+41|Se o jogo estiver lento, é recomendado diminuir a qualidade das texturas.
+42|Efeitos de iluminação. Quase não afeta o desempenho das placas de vídeo atuais. Desativar esta opção só melhora o desempenho em placas antigas.
+44|Desmarque para desligar os efeitos de autoexposição
+45|Autoexposição
+46|Desmarque para desligar os efeitos de luz dinâmica
+47|Luzes dinâmicas
+48|Bump mapping (relevo). Ativar esta opção afeta muito o desempenho do jogo, mas também melhora os gráficos.
+49|Relevo
+50|O efeito de paralaxe deixa o visual mais realista. Ativar esta opção afeta o desempenho do jogo, mas também melhora os gráficos.
+51|Paralaxe
+53|Clique em 'Procurar atualizações' para ver a lista de atualizações disponíveis
+54|Procurar atualizações automaticamente
+55|Clique em 'Procurar atualizações' para obter as atualizações disponíveis (é preciso estar conectado à Internet).
+56|Procurar atualizações
+57|Clique para começar a baixar a atualização
+58|Baixar atualização
+59|Andamento do download.
+60|Abre o jogo com as configurações atuais.
+61|Jogar
+62|Salvar configurações e sair
+63|Sair
+65|Digite o número de série:
+66|Este número de série é inválido
+67|OK
+68|Voltar
+71|Ativação do X-Blades
+72|Para jogar X-Blades, é preciso ativar o produto. Você pode fazer isso pela Internet (requer uma conexão ativa) ou por telefone. A ativação pela Internet não exige dados pessoais e leva só alguns segundos.<br>Você também pode registrar o X-Blades. Como usuário registrado, você terá acesso a material bônus gratuito e outros benefícios. Se não quiser se registrar agora, basta desmarcar o campo abaixo.<br><br>A ativação por telefone é anônima.
+73|Registrar agora
+74|<br><br>Foi detectada uma mudança na configuração de hardware
+75|Ativar o produto pela Internet
+76|Ativar o produto por telefone
+77|Ativar pela Internet
+78|Ativar por telefone
+79|Ativar mais tarde
+81|Ativação por telefone
+82|Quer ativar o X-Blades por telefone? Na Alemanha: 01805 - 989939 (ZUXXEZ); de outros países: +49(0)721- 91510500
+83|Será solicitado o seguinte código de ativação:
+84|Você vai receber um código de acesso. Digite esse código no campo abaixo:
+85|A ativação do produto falhou! O código de acesso digitado é inválido. Confira o código e tente de novo.
+86|Ativação concluída!
+87|Obrigado! A ativação do X-Blades foi concluída com sucesso.
+88|O seu código de acesso é:
+89|Anote este código de acesso para uso futuro.
+90|Dados da conexão com a Internet
+91|Não é comum, mas talvez seja preciso informar os dados da sua conexão com a Internet (por exemplo, servidores proxy). Para isso, clique no botão 'Configurar conexão' (normalmente, basta clicar em 'Continuar').
+92|Continuar
+94|Clique para mudar as configurações da conexão
+95|Configurar conexão
+96|Selecione as configurações da conexão com a Internet
+97|Conexão direta com a Internet
+98|Usar a configuração padrão do registro
+99|Configuração manual de proxy:
+100|Servidor proxy:
+101|Usuário do proxy:
+102|Senha do proxy:
+103|Registro
+104|Preencha os campos abaixo. Todos os campos marcados são obrigatórios.
+105|Nome*
+106|Sobrenome*
+107|Endereço*
+108|Endereço 2
+109|CEP*
+110|Cidade*
+111|Estado
+112|País*
+113|Nascimento*<br>(AAAA-MM-DD)
+114|Sexo*
+115|E-mail*
+116|Telefone
+117|Fax
+118|CPU
+119|RAM
+120|Placa de vídeo
+121|Placa de som
+122|Sistema operacional
+123|M
+124|F
+125|Preencha todos os campos obrigatórios
+126|Conectando…
+127|A conexão falhou.\n(Servidor de ativação não especificado).
+128|A conexão falhou. Não foi possível conectar ao servidor. Verifique a sua conexão com a Internet (a ativação usa o protocolo HTTPS).\nSe a conexão estiver funcionando, o servidor pode estar temporariamente indisponível. Tente de novo mais tarde.
+129|A ativação falhou. Número de série inválido. (Não encontrado no banco de dados de ativação).
+130|A ativação falhou. (Chave de ativação inválida).
+131|A ativação falhou. (Erro interno do servidor).
+132|A ativação falhou. (Erro de conexão com o banco de dados).
+133|A ativação falhou. Você já ativou o jogo vezes demais. Faça a ativação por telefone.
+134|A ativação falhou. Houve tentativas demais de ativação em computadores diferentes. Faça a ativação por telefone.
+135|O seu jogo não está registrado
+136|Como usuário registrado, você terá acesso imediato a material bônus gratuito e outros benefícios. Quer se registrar agora?
+137|Registrar agora!
+138|Lembrar mais tarde
+139|Nunca registrar
+141|Quer apagar todos os jogos salvos e configurações?
+143|Alto-falantes
+144|Padrão
+145|Estéreo
+146|5.1

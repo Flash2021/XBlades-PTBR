@@ -1,0 +1,61 @@
+0|window_title|X-Blades|J X-Blades
+1|=gui_pc:5
+2|=gui_pc:6
+3|=gui_pc:7
+4|=gui_pc:8
+5|=gui_pc:9
+6|=gui_pc:10
+7|shop_notEnoughRage|Not enough rage!|J 怒りが足りません！
+8|shop_notEnoughMoney|Not enough souls!|J ソウルが足りません！
+9|shop_darkMagicWarning|Are you sure you want to use \n the Dark power of the Curse?|J 闇の呪いの力を\n本当に使用しますか？
+10|shop_bindWarning|Bind %s to this action button?|J %s をこのアクションボタンに割り当てますか？
+11|shop_buySkill_bind|Would you like to bind this skill to an action button?|J このスキルをアクションボタンに割り当てますか？
+12|shop_buySkill_1|Buy skill \n"|J スキル\n「
+13|shop_buySkill_2|"\n for|J 」\nを
+14|shop_buySkill_3|souls?|J ソウルで購入しますか？
+15|shop_buySkill_4|Use \n"|J 使用：\n
+16|shop_skillCostInfo|\n\nPrice:|J \n\n価格：
+17|shop_draggedInfo|\n(dragged)|J \n（ドラッグ）
+18|menu_new_game|NEW GAME|J 新規ゲーム
+19|menu_start_anew|NEW START|J 新規スタート
+20|menu_load_game|LOAD GAME|J ロード
+21|menu_save_game|SAVE GAME|J セーブ
+22|menu_options|OPTIONS|J オプション
+23|menu_bestiary|BESTIARY|J モンスター情報
+24|menu_dlc_level|MISSIONS|J ミッション
+25|menu_video|DIARY|J 日記
+26|menu_credits|CREDITS|J スタッフ一覧
+27|menu_quit|QUIT|J 終了
+28|menu_easy|NORMAL|J ノーマル
+29|menu_normal|HARD|J ハード
+30|menu_hard|PRO|J プロ
+31|menu_diff_back|^x:B^ BACK|J ^x:B^ 戻る
+32|menu_continue|CONTINUE|J 続行
+33|confirm_quit_game|Quit game?|J ゲームを終了しますか？
+34|confirm_quit_to_main_menu|Return to main menu? All unsaved progress will be lost.|J メインメニューに戻りますか？　未保存の進行状況はすべて失われます。
+35|button_game_menu|MENU|J メニュー
+36|button_save_game|^x:A^ SAVE|J ^x:A^ セーブ
+37|=main:31
+38|button_default|^x:X^ By default|J ^x:X^ デフォルト
+39|button_video_hd|PLAY (HD)|J 再生（HD）
+40|button_video_sd|PLAY (SD)|J 再生（SD）
+41|button_video|^x:A^ PLAY|J ^x:A^ 再生
+42|load_confirmation|Do you want to load this saved game? All unsaved progress will be lost.|J このセーブデータを読み込みますか？　未保存の進行状況はすべて失われます。
+43|save_confirmation|Do you want to save game to this slot?|J このスロットにゲームをセーブしますか？
+44|save_overwrite_confirmation|This slot is not empty. Do you still want to use this slot? All data saved in this slot will be lost.|J このスロットにはデータが存在します。このスロットを使用しますか？　このスロットに保存されているデータはすべて失われます。
+45|no_profile|Option disabled|J オプションを無効にしました
+46|save_success|Game saved|J セーブしました
+47|save_error|Error while saving game|J セーブ中にエラーが発生しました
+48|load_error|Error while loading saved game|J セーブデータの読み込み中にエラーが発生しました
+49|save_game_info|%s, souls: %s, %s|J %s、ソウル： %s、%s
+50|autosave_game_info|%s, souls: %s, %s (auto)|J %s、ソウル： %s、%s （自動）
+51|save_easy|Normal|J ノーマル
+52|save_normal|Hard|J ハード
+53|save_hard|Pro|J プロ
+54|empty_save_slot|(empty)|J （データなし）
+56|loc_combat_time|Level completed in %d:%02d.%02d|J ステージクリア時間　%d：%02d、%02d
+57|bestiary_notification|Bestiary updated|J モンスター情報が更新されました
+58|shop_notification|New skills available|J 新規スキルが使用可能になりました
+59|demo_msg|DEMO|J デモ
+60|victory_msg|Victory!|J 勝利！
+61|button_play_dlc|^x:A^ PLAY|J ^x:A^ PLAY

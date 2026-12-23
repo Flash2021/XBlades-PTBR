@@ -1,0 +1,42 @@
+0|Pressione START...
+1|carregando...
+2|Artefatos para o nível %d: %d
+3|Fragmento de Artefato de Prata
+4|Artefatos de prata aumentam o nível da sua habilidade de tiro.
+5|Fragmento de Artefato de Ouro
+6|Artefatos de ouro aumentam o nível da sua habilidade corpo a corpo.
+7|Fragmento de Artefato de Rubi
+8|Artefatos de rubi aumentam o nível da sua habilidade de ataque aéreo.
+10|Melhoria de Tiro: Nível %d
+11|Melhoria Corpo a Corpo: Nível %d
+12|Melhoria de Ataque Aéreo: Nível %d
+14|* Mais dano aos inimigos.\n* Um tiro isolado causa mais dano do que os disparos em rajada.
+15|* Mais dano aos inimigos.\n* Ayumi pode atirar em vários inimigos ao mesmo tempo.
+16|* Mais dano aos inimigos.\n* Ayumi encerra um combo corpo a corpo com um disparo poderoso.
+17|* Combo corpo a corpo com um golpe final poderoso.\n* Você recebeu novas gunblades
+18|* Vários golpes corpo a corpo com um golpe final poderoso.\n* Você recebeu novas gunblades
+19|* Longo combo corpo a corpo com um golpe final poderoso.\n* Você recebeu novas gunblades
+20|* Ayumi salta e atinge os inimigos à frente dela.
+21|* Ayumi salta bem alto e atinge os inimigos à frente dela.
+22|* Ayumi salta bem alto e atinge todos os inimigos no chão ao redor dela.
+24|( ^s:tps/fire_secondary^ ou ^x:RT^ )
+25|Trave a mira em um alvo com ^s:script/lock^ , mova-se com ^k:WASD^ e atire ao mesmo tempo com ^s:tps/fire_secondary^ ou \n trave a mira em um alvo com ^x:LT^ , mova-se com ^x:LS^ e atire ao mesmo tempo com ^x:RT^ . \n Ayumi vai atirar no inimigo travado e na direção do movimento ao mesmo tempo.
+26|Pressione ^s:tps/fire_primary^ duas vezes seguidas e atire com ^s:tps/fire_secondary^ ou \n pressione ^x:X^ duas vezes seguidas e atire com ^x:RT^ . O ritmo é importante.
+27|( ^s:tps/fire_primary^ , ^s:tps/fire_primary^ + ^s:tps/fire_secondary^ ou \n ^x:X^ , ^x:X^ + ^x:RT^ )
+28|Pressione ^s:tps/fire_primary^ e segure ^s:tps/fire_primary^ enquanto se move com ^k:WASD^ em qualquer direção ou \n pressione ^x:X^ , segure ^x:X^ e mova ^x:LS^ em qualquer direção. O ritmo é importante.
+29|Pressione ^s:tps/fire_primary^ , ^s:tps/fire_primary^ e segure ^s:tps/fire_primary^ enquanto se move com ^k:WASD^ em qualquer direção ou \n pressione ^x:X^ , ^x:X^ , segure ^x:X^ e mova ^x:LS^ em qualquer direção. O ritmo é importante.
+30|Pressione ^s:tps/fire_primary^ , ^s:tps/fire_primary^ , ^s:tps/fire_primary^ e segure ^s:tps/fire_primary^ enquanto se move com ^k:WASD^ em qualquer direção ou \n pressione ^x:X^ , ^x:X^ , ^x:X^ , segure ^x:X^ e mova ^x:LS^ em qualquer direção. O ritmo é importante.
+31|( ^s:tps/jump^ + ^s:tps/fire_primary^ ou \n ^x:A^ + ^x:X^ )
+32|( ^s:tps/jump^ , ^s:tps/jump^ , ^s:tps/fire_primary^ ou \n ^x:A^ , ^x:A^ , ^x:X^ )
+35|BOM
+36|ÓTIMO
+37|INCRÍVEL
+38|EXCELENTE
+39|PERFEITO
+40|FANTÁSTICO
+41|SOBERBO
+42|IMPARÁVEL
+43|INACREDITÁVEL
+44|IMPOSSÍVEL
+45|Golpes <font=script_reg_small>x</font>%d
+46|Almas x %s

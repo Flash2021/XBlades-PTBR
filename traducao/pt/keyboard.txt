@@ -1,0 +1,50 @@
+0|Botão dir.
+1|Botão esq.
+2|Botão meio
+3|Esc
+4|Backspace
+5|Tab
+6|Enter
+7|Ctrl
+8|Shift
+9|Shift dir.
+10|Num *
+11|Alt
+12|Espaço
+13|Caps Lock
+14|Num Lock
+15|Scroll Lock
+16|Num 7
+17|Num 8
+18|Num 9
+19|Num -
+20|Num 4
+21|Num 5
+22|Num 6
+23|Num +
+24|Num 1
+25|Num 2
+26|Num 3
+27|Num 0
+28|Num Del
+29|Sys Req
+30|Num Enter
+31|Ctrl dir.
+32|Num /
+33|Print Screen
+34|Alt Gr
+35|Pause
+36|Break
+37|Home
+38|Seta cima
+39|Page Up
+40|Seta esq.
+41|Seta dir.
+42|End
+43|Seta baixo
+44|Page Down
+45|Insert
+46|Delete
+47|Windows esq.
+48|Windows dir.
+49|Menu

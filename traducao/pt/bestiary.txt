@@ -1,0 +1,61 @@
+0| - novo!
+1|Fantasmas
+2|O Ser das Trevas trouxe de volta à vida aqueles que foram seus servos em um passado muito distante e deu a eles o poder de flutuar. Quando cinco Fantasmas formam um pentagrama, liberam uma energia intensa das Trevas. No entanto, basta destruir um dos cinco para quebrar o poder do pentagrama. Como todo espírito maligno, os Fantasmas temem o aço e são fracos contra a magia elemental.
+3|O Ser da Luz
+4|Como a sua postura severa já sugere, o Ser da Luz tem um poder imenso. Ele protege o Artefato das Trevas, mas ninguém sabe por quê. Mestre da magia, ataca com feitiços muito fortes. O raio de luz que ele lança, por exemplo, derruba o alvo e causa um dano terrível. Como muitos magos, o Ser da Luz não gosta de lutar de perto. Mas, se for preciso, as suas garras enormes abrem feridas profundas. O seu único ponto fraco são as magias das Trevas e de fogo, um recurso importante para sobreviver à luta contra ele.
+5|Jay
+6|Jay também é um caçador de tesouros viajante, que conhece Ayumi na ilha. Ele a salva quando ela cai em uma armadilha e já não tem saída, e tenta desfazer a maldição dela, mas sem sucesso. Depois, ajuda Ayumi na luta contra o Ser das Trevas. Este jovem herói tem uma habilidade rara para a sua idade: ataca os inimigos com uma grande explosão do poder da Luz e dá socos de uma força cruel.
+7|O Ser das Trevas
+8|O guardião da ilha onde está escondido o Artefato da Luz. Mesmo as maiores magias de ataque tiram só uma parte mínima da energia do Ser das Trevas, mas um golpe forte de lâmina pode romper a defesa dele e até decepar os seus membros. É claro que isso não passa de boato, pois ninguém que tentou voltou vivo.
+9|O Ser das Trevas no Templo
+10|Dentro do templo também estão os companheiros do Ser das Trevas. Os seus servos fiéis, os Feiticeiros Pangolins, estão sempre ao lado dele. Eles usam poderosas magias de fogo e não deixam Ayumi se aproximar do mestre. Por ele, estão sempre dispostos a lutar até o fim.
+11|O Ser das Trevas nos Portões
+12|O Ser das Trevas invoca os seus servos mais fiéis para se proteger de quase todos os ataques. Só depois de acabar com os Espíritos e os Pangolins que o protegem e romper essa muralha é que Ayumi consegue cravar as lâminas nele. Mas é aí que o Ser das Trevas invoca um tornado gigantesco. A única forma de não ser lançada ao mar e ter um fim trágico é se mover com cautela e esperar a hora certa.
+13|Jay, o Possuído
+14|O poder das Trevas possuiu Jay e o transformou. Ele ganhou uma grande força mágica e física, mas pagou um preço: ficou fraco contra a magia da Luz.
+15|Pango
+16|Sempre inquietos e sedentos de sangue, os Pangos não usam magia, mas compensam com presas afiadas, muita agilidade e um número enorme. Eles cercam a presa, esgotam as forças dela com mordidas e socos sem trégua e, no fim, a derrubam a chutes e a fazem em pedaços.
+17|Guerreiros Pangolins
+18|Segundo a lenda, são criaturas nascidas da fusão entre deuses e humanos. Viviam em uma civilização primitiva e pacífica, até que o Ser das Trevas as dominou e transformou a mente delas. Como ele não ensinou os Guerreiros Pangolins a lutar, eles não têm nem as habilidades básicas de combate, e só são de temer quando atacam em grande número.
+19|Feiticeiros Pangolins
+20|Os mais poderosos entre os servos do Ser das Trevas, os Feiticeiros Pangolins dominam vários tipos de magia. No entanto, são fracos contra o teletransporte e contra todo tipo de magia elemental. Mesmo nos Feiticeiros imunes a ataques mágicos, a magia de gelo funciona.
+21|Espírito de Gelo
+22|Os Espíritos de Gelo são a encarnação da magia de gelo. Fruto de experiências perigosas de magos antigos, eles cobrem o corpo do inimigo de gelo, o que impede o uso de magia e o deixa mais lento. Como os outros Espíritos, são fracos contra a magia oposta à deles.
+23|Espírito de Fogo
+24|Encarnação da magia de fogo, o Espírito de Fogo nasceu na criação do mundo, quando a atividade vulcânica fervia na superfície da terra. Quem tiver o azar de encontrar um deles deve estar preparado para morrer queimado por chamas violentas. Como os outros Espíritos, é fraco contra a magia oposta à dele.
+25|Espírito das Trevas
+26|Uma "partícula" do Ser das Trevas que mal tem consciência da própria existência. Um pouco diferente dos vampiros, que dependem do sangue alheio, o Espírito das Trevas derrete o inimigo com magia das Trevas e depois suga a energia dele. Como gasta muita energia e ressurge depressa, vive faminto e tem uma agressividade fora do comum.
+27|Guardião das Trevas
+28|Uma substância de grande poder, que costuma surgir ao lado do Ser das Trevas. Não se sabe se é um servo dele ou um produto da sua magia. É perigosa porque, além dos feitiços fortes, há as partículas explosivas que o Ser das Trevas dispara. Como os outros Espíritos, é fraca contra a magia oposta à dela.
+29|Guardião do Gelo
+30|Segundo a lenda, o Guardião do Gelo é o mais antigo dos Espíritos de Gelo. Como eles, ataca com magia de gelo e lança bandos de Espíritos em investidas suicidas para congelar o inimigo. Como os outros Espíritos, é fraco contra a magia oposta à dele.
+31|Maldição
+32|A magia das Trevas em forma concreta, que age quase como se tivesse consciência. Não consegue lançar magias de ataque, mas invoca várias criaturas terríveis. Armas e magias quase não causam dano a ela, mas, quando todas as criaturas que a Maldição invocou são destruídas, os ataques param por algum tempo.
+33|Controlador
+34|Máquinas antigas, restauradas só em parte, que o Ser das Trevas usa para transformar e controlar criaturas. Os Controladores vigiam os Pangolins e outros prisioneiros enquanto eles são transformados em guerreiros e servos das Trevas. Têm uma blindagem pesada e metralhadoras enormes, mas, por causa desse equipamento, reagem devagar. São muito fracos contra a eletricidade, que causa curto-circuito nos seus circuitos minúsculos.
+35|Galápago Gigante
+36|Antes de serem capturados e transformados pelo Ser das Trevas, os Galápagos Gigantes eram criaturas tranquilas que viviam em uma ilha muito distante. Na transformação, receberam uma armadura pesada, imune às balas e à magia de gelo. Eles lançam ataques de fogo poderosos, mas não têm defesa contra o fogo.
+37|Galápago
+38|Depois de mexer com os Galápagos Gigantes, o Ser das Trevas começou a fabricar criaturas menores da mesma linhagem. Estes clones têm metade do tamanho do original, pouca vida e uma armadura fina, mas obedecem às ordens sem questionar. Nos que foram transformados mais a fundo, nenhum ataque funciona, a não ser a magia da Luz.
+39|Seis-Asas
+40|Criatura voadora em forma de inseto, parecida com uma libélula de um único olho enorme. Na verdade, quase não enxerga: só consegue caçar durante o voo, guiada pelo calor do corpo da presa. O olho serve de lente para acertar a vítima com magia. Um guerreiro experiente consegue derrotar um Seis-Asas só com uma faca e uma certa habilidade. Balas e magias de ataque também acertam bem um Seis-Asas no ar.
+41|Seis-Asas Ancião
+42|O mais velho dos Seis-Asas vivia escondido à sombra dos penhascos, em paz com os Pangos, que dividiam a comida com ele. Se ele é atacado, os Pangos o protegem com todas as forças, por isso não dá para atingir o Seis-Asas Ancião sem antes imobilizar os Pangos. Como é muito sensível ao calor, prefere atacar de longe. E nem é preciso dizer que é fraco contra as magias da Luz e de fogo.
+43|Caranguejos
+44|Criaturas pequenas de três patas. Têm a armadura fina, não usam magia de defesa e são fracas contra armas, mas é muito difícil acertar um golpe nelas. Sozinhas ou em grupo, não parecem perigosas. Só que, enquanto cada uma parece agir por conta própria, elas atacam pelos lados ao mesmo tempo, derrubam o inimigo e acabam com ele. Ao que parece, o Ser das Trevas criou os Caranguejos para fazer reconhecimento e sabotagem.
+45|Aranhas
+46|As caçadoras mais antigas deste mundo são as Aranhas. Foram as primeiras combatentes que o Ser das Trevas pôs no seu exército. Ele deu a elas uma armadura resistente e o poder de disparar um raio terrível. Dá para romper a defesa delas com magia elétrica, que derrete a carapaça dura. Mesmo assim, o Ser das Trevas não as aprimorou mais, já que tempestades são muito raras na ilha.
+47|A Aranha Rainha
+48|A Aranha Rainha controla as crias que gerou. Coberta por uma armadura e hábil no uso da magia, ela guarda os andares superiores do castelo. Cabe às Aranhas impedir que alguém chegue até ela, mas também há pequenas criaturas imunes a ataques mágicos. Elas cercam a Aranha Rainha e a protegem da magia, que é o seu maior ponto fraco.
+49|Gerador de Monstros
+50|Dispositivo tecnomágico que teletransporta todos os monstros que estão a uma certa distância de Ayumi. É protegido por uma poderosa magia de defesa e só pode ser destruído com as lâminas.
+51|Cristal vermelho
+52|Cristal que guarda energia de Fúria acumulada por muito tempo.
+53|Cristal verde
+54|Cristal que guarda energia de Vida acumulada por muito tempo.
+55|Cristal amarelo
+56|Cristal que guarda energia de Almas acumulada por muito tempo.
+57|Cristal de fogo
+58|Cristal que guarda energia de Fogo acumulada por muito tempo. Também dá magia de fogo às lâminas.
+59|Cristal de gelo
+60|Cristal que guarda energia de Gelo acumulada por muito tempo. Quando quebrado, congela todos os inimigos ao seu alcance.

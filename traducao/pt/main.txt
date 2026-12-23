@@ -1,0 +1,54 @@
+0|X-Blades
+7|Fúria insuficiente!
+8|Almas insuficientes!
+9|Quer mesmo usar\no poder da Maldição das Trevas?
+10|Atribuir %s a este botão de ação?
+11|Quer atribuir esta habilidade a um botão de ação?
+12|Comprar a habilidade\n"
+13|"\npor
+14|almas?
+15|Usar\n"
+16|\n\nPreço:
+17|\n(arrastando)
+18|NOVO JOGO
+19|RECOMEÇAR
+20|CARREGAR
+21|SALVAR
+22|OPÇÕES
+23|BESTIÁRIO
+24|MISSÕES
+25|DIÁRIO
+26|CRÉDITOS
+27|SAIR
+28|NORMAL
+29|DIFÍCIL
+30|PRO
+31|^x:B^ VOLTAR
+32|CONTINUAR
+33|Sair do jogo?
+34|Voltar ao menu principal? Todo o progresso não salvo será perdido.
+35|MENU
+36|^x:A^ SALVAR
+38|^x:X^ Padrão
+39|ASSISTIR (HD)
+40|ASSISTIR (SD)
+41|^x:A^ ASSISTIR
+42|Quer carregar este jogo salvo? Todo o progresso não salvo será perdido.
+43|Quer salvar o jogo neste espaço?
+44|Este espaço não está vazio. Quer usar mesmo assim? Todos os dados salvos nele serão perdidos.
+45|Opção desativada
+46|Jogo salvo
+47|Erro ao salvar o jogo
+48|Erro ao carregar o jogo salvo
+49|%s, almas: %s, %s
+50|%s, almas: %s, %s (auto)
+51|Normal
+52|Difícil
+53|Pro
+54|(vazio)
+56|Fase concluída em %d:%02d.%02d
+57|Bestiário atualizado
+58|Novas habilidades disponíveis
+59|DEMO
+60|Vitória!
+61|^x:A^ JOGAR

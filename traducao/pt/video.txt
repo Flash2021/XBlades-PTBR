@@ -1,0 +1,32 @@
+0|O mapa
+1|O Artefato das Trevas
+2|A Maldição se manifesta
+3|O sonho
+4|A armadilha
+5|O resgate
+6|Encontro com o Ser das Trevas
+7|A fuga do Ser das Trevas
+8|O Templo das Trevas
+9|A transferência da Maldição
+10|O Ser das Trevas, outra vez
+11|O Possuído
+12|A fuga do Possuído
+13|Antes da batalha final
+14|Final ruim
+15|Final bom
+17|O mapa mostrava o caminho até um templo em ruínas, um lugar solitário e esquecido... Será que vou achar aqui um tesouro com um poder mágico daqueles, com que eu não paro de sonhar? Bom, mesmo que seja só uma bugiganga, sempre dá para vender. De qualquer forma, ainda bem que vim sozinha. Parceiro só atrapalha, e ainda por cima eu teria que dividir o tesouro. Nem pensar!
+18|Cheguei ao coração do templo, e lá estava o artefato. Era um tesouro além da minha imaginação! Mas havia uma criatura parecida com um leão tomando conta dele, um tal de "Ser da Luz". Nem dei bola para aquele sermão de profeta. Para pôr as mãos no artefato, vale tudo!
+19|Será que eu devia ter dado ouvidos ao Ser da Luz? Não, não, nada de pensar assim! Mas que foi horrível, foi. O artefato estava amaldiçoado, e parece que o tal "Ser das Trevas" lançou o poder maligno dele contra mim. Quando o Ser da Luz viu aquilo, usou uma magia poderosa e me mandou para bem longe... Por que será?
+20|Que sensação horrível... Uma gosma negra surgiu na minha mão e foi me devorando inteira. Era como um pesadelo terrível, só que era real! Quando voltei a mim, percebi que o Ser da Luz tinha me mandado para uma ilha estranha. Por que será que ele fez isso?
+21|Aqui eu enfrentei umas criaturas bem chatas, mas nada de mais. Só que, de repente, caí em uma armadilha dentro de uma torre. Todas as saídas se fecharam, e lanças afiadas de metal começaram a brotar do chão ao meu redor! Até eu cheguei a pensar que era o meu fim...
+22|Foi aí que apareceu o Jay. Ele é convencido, mas é gente boa... só um pouquinho, viu? À primeira vista parece um magrelo indefeso, mas tem um poder incrível, que ele chama de "magia da Luz". O Jay me tirou da armadilha e... bom, acho que agora tenho um amigo nesta ilha. Ele está procurando o "Artefato da Luz". Será que isso pode acabar com a minha maldição também?
+23|O Ser das Trevas e o Jay já estavam no meio da luta. Foi esse deus maligno, com certeza, que armou a armadilha que quase me matou. Por isso resolvi ajudar o meu novo amigo. Mas o Jay ficou bancando o herói machão e tentando me proteger. Ele não muda mesmo... Mas até que esse jeito dele é fofo.
+24|O Ser das Trevas errou alguns golpes. Quando acertei em cheio o meu ataque especial, tive certeza de que tinha vencido. Só que ele se recompôs e, para a minha surpresa, largou a luta e fugiu! O Jay foi atrás, só para bancar o machão, como sempre. Mas será que não é perigoso...? Hã? O que eu estou dizendo? Eu, preocupada com o Jay? Até parece!
+25|Ai, ai, eu sabia. Encontrei o Jay no Templo das Trevas, ferido e fraco. O Ser das Trevas tinha vencido... e recuperado o poder dele. Para isso, ele precisava do corpo do Jay. Agora é a minha vida que está na mira, para ele ter nas mãos todo o poder das Trevas...
+26|Encontrei o Artefato da Luz. Quando toquei nele, perdi os sentidos, mas o poder das Trevas sumiu. Deu certo! Só que, não sei por quê, não consigo ficar feliz de verdade. O poder das Trevas foi atrás de um novo corpo... e esse corpo foi o do Jay.
+27|O poder do Ser das Trevas parece não ter fim. Mas eu já derrotei esse cara duas vezes, então por que não uma terceira? Pode vir quando quiser!
+28|O Ser das Trevas estava enfraquecido, e o ataque do Jay, possuído pelas Trevas, pegou aquele monstro de surpresa. O Jay... quer dizer, o Possuído agora usa o poder das Trevas como bem entende. E a próxima vítima que ele escolheu sou eu. Mas eu não vou perder de jeito nenhum! (Ah, Jay... por que eu tenho que lutar logo com você?)
+29|Derrotei o Possuído. E é claro que torci para o Jay voltar a ser quem era... Mas a Maldição das Trevas é forte demais, e o Jay virou mais uma vítima dela. Todas as minhas esperanças... as minhas... ah, será que ninguém vai me acordar deste pesadelo? Alguém, por favor!
+30|Parece que só restam duas pessoas na ilha: eu e o Possuído... o Jay. A batalha final vai ser uma prova dura para mim. Mas que fim me espera? Será que fiz as escolhas certas? Logo vou saber a resposta...
+31|Derrotei o Possuído! Matei o Jay, a pessoa que me salvou, com as minhas próprias mãos! Ainda não consigo acreditar... No calor da batalha, esqueci que um dia houve bondade no coração do inimigo à minha frente. Foi o Jay que me salvou daquela armadilha. Por que tinha que acabar assim? Por que precisei perder algo tão precioso por esta vitória?
+32|Foi uma luta difícil, mas nem por um segundo esqueci que o bom Jay estava dentro daquele monstro terrível. Só de pensar nisso, o meu coração se partia em dois. Talvez tenha sido por esse sentimento que o Ser da Luz veio nos ajudar. Ele usou uma magia de poder imensurável e libertou o Jay das Trevas. Agora está tudo resolvido... Tudo voltou a ficar em paz.

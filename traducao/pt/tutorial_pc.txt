@@ -1,0 +1,13 @@
+0|Comece a sua busca pelo artefato.\n Use ^k:WASD^ ou ^x:LS^ para se mover.
+1|Continue a sua busca pelo artefato.\n Use ^s:tps/jump^ ou ^x:A^ para pular.
+2|Você precisa encontrar o artefato.\n Pressione ^s:tps/jump^  ou ^x:A^ durante o pulo para ir mais alto.
+3|Emboscada! \n Use ^s:tps/fire_primary^  ou ^x:X^ para atacar.
+4|Os seus ataques não alcançam os Seis-Asas.\n Use ^s:tps/fire_secondary^ ou ^x:RT^ para atirar.
+5|Pressione ^k:ESC^ ou ^x:BACK^ para abrir o menu de habilidades.\n Aprenda a habilidade "Terremoto" e escolha um botão de ação para ela.
+6|Pressione ^k:ESC^ ou ^x:BACK^ para fechar o menu de habilidades.
+7|Aprenda a habilidade "Terremoto".
+8|Atribua "Terremoto" a um dos botões de ação.
+9|Ataque para acumular fúria e use "Terremoto"\n quando a barra de fúria estiver pela metade.
+10|O único ponto fraco dos Espíritos de Gelo é a magia de fogo:\n balas e lâminas não funcionam contra eles. Use "Bola de Fogo".\n (Pressione ^k:ESC^ ou ^x:BACK^ para abrir o menu de habilidades).
+11|Você precisa continuar a busca pelo artefato.
+12|Parece haver algo nestes sarcófagos. Talvez guardem objetos valiosos.\nTente destruir todos com as lâminas.

@@ -1,0 +1,43 @@
+0|x/start_text|Press START...|J PRESS START...
+1|gui/loading|loading...|J 読み込み中...
+2|bonus/to_next|Artifacts to reach level %d : %d|J レベル%d到達までの秘宝数：%d
+3|bonus/header_0|Silver Artifact Part|J シルバーの秘宝のかけら
+4|bonus/descr_0|Silver artifacts improve your shooting skill level|J シルバーの秘宝で射撃スキルのレベルが上がります。
+5|bonus/header_1|Gold Artifact Part|J ゴールドの秘宝のかけら
+6|bonus/descr_1|Gold artifacts improve your melee skill level|J ゴールドの秘宝で近接戦スキルのレベルが上がります。
+7|bonus/header_2|Ruby Artifact Part|J ルビーの秘宝のかけら
+8|bonus/descr_2|Ruby artifacts improve your airstrike skill level|J ルビーの秘宝でジャンプ攻撃スキルのレベルが上がります。
+10|bonus/levelup_header0|Shooting Upgrade Level %d|J 射撃スキルアップグレード：\tレベル%d
+11|bonus/levelup_header1|Melee Upgrade Level %d|J 近接戦スキルアップグレード：\tレベル%d
+12|bonus/levelup_header2|Airstrike Upgrade Level %d|J ジャンプ攻撃スキルアップグレード：\tレベル%d
+14|bonus/levelup_descr0_1|* Increased damage dealt to enemies.\n* Single bullets make more damage than bursts.|J * 敵に\t与えるダメージが\t増加します。\n* 弾1発で\t与えるダメージが\t乱射時よりも\t高くなります。
+15|bonus/levelup_descr0_2|* Increased damage dealt to enemies.\n* Ayumi can shoot several enemies at once.|J * 敵に\t与えるダメージが\t増加します。\n* 複数の敵を\t一度に\t射撃できます。
+16|bonus/levelup_descr0_3|* Increased damage dealt to enemies.\n* Ayumi does several melee strikes with shot in the end of combo.|J *  敵に\t与えるダメージが\t増加します。\n* 大射撃とともに\t近接戦コンボを\t決めます。
+17|bonus/levelup_descr1_1|* Melee combo with a powerful ending blow.\n* You received new gunblades|J * 近接戦コンボのあと、\t強烈なフィニッシュ技を\t放ちます。\n* 新ガンブレードを入手
+18|bonus/levelup_descr1_2|* Several melee strikes with a powerful ending blow.\n* You received new gunblades|J * 近接攻撃を何度か繰り出したあと、\t強烈なフィニッシュ技を\t放ちます。\n* 新ガンブレードを入手
+19|bonus/levelup_descr1_3|* Long melee combo with a powerful ending blow.\n* You received new gunblades|J * 長い近接戦コンボを決めたあと、\t強烈なフィニッシュ技を\t放ちます。\n* 新ガンブレードを入手
+20|bonus/levelup_descr2_1|* Ayumi jumps into the air striking enemies in front of her.|J * ジャンプして\t前方にいる敵を\t攻撃します。
+21|bonus/levelup_descr2_2|* Ayumi jumps high into the air and hits enemies in front of her.|J * 上空高くジャンプして\t前方にいる敵を\t攻撃します。
+22|bonus/levelup_descr2_3|* Ayumi jumps high into the air and hits all enemies on the ground around her.|J * 上空高くジャンプして\t周囲にいる全ての敵を\t攻撃します。
+24|bonus/levelup_combo0_1|( ^s:tps/fire_secondary^ or ^x:RT^ )|J （ ^s:tps/fire_secondary^ または ^x:RT^ ）
+25|bonus/levelup_combo0_2|Lock a target with ^s:script/lock^ , move at the same time with ^k:WASD^ while shooting with ^s:tps/fire_secondary^ or \n lock a target with ^x:LT^ , move at the same time with ^x:LS^ while shooting with ^x:RT^ . \n Ayumi will fire in the direction of the targeted enemy and in the direction of movement at the same time.|J ^s:script/lock^ でターゲットにロックオンし、^k:WASD^ で移動しながら ^s:tps/fire_secondary^ で射撃。\nもしくは、^x:LT^ でターゲットにロックオンし、^x:LS^ で移動しながら ^x:RT^ で射撃。\nアユミはロックオンした敵の方向と、進行方向に同時に弾を発射する。
+26|bonus/levelup_combo0_3|Press ^s:tps/fire_primary^ twice in succession and shoot with ^s:tps/fire_secondary^ or \n press ^x:X^ twice in succession and shoot with ^x:RT^ . Timing is important.|J ^s:tps/fire_primary^ を素早く2回押し、^s:tps/fire_secondary^ で射撃。\nもしくは、^x:X^ を素早く2回押し、^x:RT^ で射撃。タイミングが重要になる。
+27|bonus/levelup_combo0_3_tut|( ^s:tps/fire_primary^ , ^s:tps/fire_primary^ + ^s:tps/fire_secondary^ or \n ^x:X^ , ^x:X^ + ^x:RT^ )|J ( ^s:tps/fire_primary^、 ^s:tps/fire_primary^、^s:tps/fire_secondary^ または\n ^x:X^、^x:X^、^x:RT^ ）
+28|bonus/levelup_combo1_1|Press ^s:tps/fire_primary^ and hold down ^s:tps/fire_primary^ while moving with ^k:WASD^ keys in any direction or \n press ^x:X^ , hold down ^x:X^ and push ^x:LS^ towards any direction. Timing is important.|J ^k:WASD^ で移動しながら ^s:tps/fire_primary^ を押し、\tさらに ^s:tps/fire_primary^ を長押しする。\nもしくは、^x:LS^ で移動しながら ^x:X^ を押し、さらに ^x:X^ を長押しする。タイミングが重要になる。
+29|bonus/levelup_combo1_2|Press ^s:tps/fire_primary^ , ^s:tps/fire_primary^ and hold down ^s:tps/fire_primary^ while moving with ^k:WASD^ keys in any direction or \n press ^x:X^ , ^x:X^ , hold down ^x:X^ and push ^x:LS^ towards any direction. Timing is important.|J ^k:WASD^ で移動しながら ^s:tps/fire_primary^、^s:tps/fire_primary^ を押し、\tさらに ^s:tps/fire_primary^ を長押しする。\nもしくは、^x:LS^ で移動しながら ^x:X^、^x:X^ を押し、さらに ^x:X^ を長押しする。タイミングが重要になる。
+30|bonus/levelup_combo1_3|Press ^s:tps/fire_primary^ , ^s:tps/fire_primary^ , ^s:tps/fire_primary^ and hold down ^s:tps/fire_primary^ while moving with ^k:WASD^ keys in any direction or \n press ^x:X^ , ^x:X^ , ^x:X^ , hold down ^x:X^ and push ^x:LS^ towards any direction. Timing is important.|J ^k:WASD^ で移動しながら ^s:tps/fire_primary^、^s:tps/fire_primary^、^s:tps/fire_primary^ を押し、\tさらに ^s:tps/fire_primary^ を長押しする。\nもしくは、^x:LS^ で移動しながら ^x:X^、^x:X^、^x:X^ を押し、さらに ^x:X^ を長押しする。タイミングが重要になる。
+31|bonus/levelup_combo2_1|( ^s:tps/jump^ + ^s:tps/fire_primary^ or \n ^x:A^ + ^x:X^ )|J （ ^s:tps/jump^ + ^s:tps/fire_primary^ または \n ^x:A^ + ^x:X^ ）
+32|bonus/levelup_combo2_2|( ^s:tps/jump^ , ^s:tps/jump^ , ^s:tps/fire_primary^ or \n ^x:A^ , ^x:A^ , ^x:X^ )|J （ ^s:tps/jump^、^s:tps/jump^、^s:tps/fire_primary^ または \n ^x:A^、^x:A^、^x:X^ ）
+33|=add00_pc:32
+35|combo/head0|GOOD|J GOOD！
+36|combo/head1|GREAT|J GREAT！
+37|combo/head2|AWESOME|J WONDERFUL！
+38|combo/head3|AMAZING|J EXCELLENT！
+39|combo/head4|PERFECT|J PERFECT！
+40|combo/head5|STUNNING|J FANTASTIC！
+41|combo/head6|SUPERB|J SUPER！
+42|combo/head7|UNSTOPPABLE|J NONーSTOPPABLE！
+43|combo/head8|INCREDIBLE|J UNBELIEVABLE！
+44|combo/head9|IMPOSSIBLE|J IMPOSSIBLE！
+45|combo/format|Hits <font=script_reg_small>x</font>%d|J ヒット<font=script_reg_small>x</font>%d
+46|combo/mult_format|Souls x %s|J ソウル×%s

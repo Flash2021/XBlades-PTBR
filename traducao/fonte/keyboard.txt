@@ -1,0 +1,50 @@
+0|keyb/RMB|RMB|J 右マウスボタン
+1|keyb/LMB|LMB|J 左マウスボタン
+2|keyb/MMB|MMB|J 中央マウスボタン
+3|keyb/Esc|Esc|J Esc
+4|keyb/Backspace|Backspace|J Backspace
+5|keyb/Tab|Tab|J Tab
+6|keyb/Enter|Enter|J Enter
+7|keyb/Ctrl|Ctrl|J Ctrl
+8|keyb/Shift|Shift|J Shift
+9|keyb/Right Shift|Right Shift|J 右Shift
+10|keyb/Num *|Num *|J テンキー *
+11|keyb/Alt|Alt|J Alt
+12|keyb/Space|Space|J スペース
+13|keyb/Caps Lock|Caps Lock|J Caps Lock
+14|keyb/Num Lock|Num Lock|J Num Lock
+15|keyb/Scroll Lock|Scroll Lock|J Scroll Lock
+16|keyb/Num 7|Num 7|J テンキー 7
+17|keyb/Num 8|Num 8|J テンキー 8
+18|keyb/Num 9|Num 9|J テンキー 9
+19|keyb/Num -|Num -|J テンキー -
+20|keyb/Num 4|Num 4|J テンキー 4
+21|keyb/Num 5|Num 5|J テンキー 5
+22|keyb/Num 6|Num 6|J テンキー 6
+23|keyb/Num +|Num +|J テンキー +
+24|keyb/Num 1|Num 1|J テンキー 1
+25|keyb/Num 2|Num 2|J テンキー 2
+26|keyb/Num 3|Num 3|J テンキー 3
+27|keyb/Num 0|Num 0|J テンキー 0
+28|keyb/Num Del|Num Del|J テンキー Del
+29|keyb/Sys Req|Sys Req|J Sys Rq
+30|keyb/Num Enter|Num Enter|J テンキー Enter
+31|keyb/Right Ctrl|Right Ctrl|J 右Ctrl
+32|keyb/Num /|Num /|J テンキー /
+33|keyb/Prnt Scrn|Prnt Scrn|J Print Screen
+34|keyb/Right Alt|Right Alt|J 右Alt
+35|keyb/Pause|Pause|J Pause
+36|keyb/Break|Break|J Break
+37|keyb/Home|Home|J Home
+38|keyb/Up|Up|J 矢印キー上
+39|keyb/Page Up|Page Up|J Page Up
+40|keyb/Left|Left|J 矢印キー左
+41|keyb/Right|Right|J 矢印キー右
+42|keyb/End|End|J End
+43|keyb/Down|Down|J 矢印キー下
+44|keyb/Page Down|Page Down|J Page Down
+45|keyb/Insert|Insert|J Insert
+46|keyb/Delete|Delete|J Delete
+47|keyb/Left Windows|Left Windows|J 左Windowsキー
+48|keyb/Right Windows|Right Windows|J 右Windowsキー
+49|keyb/Application|Application|J Applicationキー

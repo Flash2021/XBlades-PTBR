@@ -1,0 +1,7 @@
+0|yes_options_button|Yes|J はい
+1|no_options_button|No|J いいえ
+2|yesButtonText|^x:A^ Yes|J ^x:A^ はい
+3|noButtonText|^x:B^ No|J ^x:B^ いいえ
+4|okButtonText|^x:A^ OK|J ^x:A^ OK
+5|=main:32
+6|display_settings_confirmation|Do you want to keep the new display settings? If you don't press OK in 15 seconds, the game will be closed and previous settings will be restored. |J この表示設定を保存しますか？　「OK」を押さずに15秒が経過すると、ゲームを終了し、元の設定に戻ります。

@@ -1,0 +1,75 @@
+0|tps/fwd|forward|J 前
+1|tps/back|backward|J 後
+2|tps/left|left|J 左
+3|tps/right|right|J 右
+4|tps/jump|jump|J ジャンプ
+5|tps/fire_primary|action 1|J アクション 1
+6|tps/fire_secondary|action 2|J アクション 2
+7|script/action3|action 3|J アクション 3
+8|script/action4|action 4|J アクション 4
+9|script/action5|action 5|J アクション 5
+10|script/action6|action 6|J アクション 6
+11|script/shootMode1|shoot 1|J 射撃 1
+12|script/shootMode2|shoot 2|J 射撃 2
+13|script/shootMode3|shoot 3|J 射撃 3
+14|script/shootMode4|shoot 4|J 射撃 4
+15|script/enrage|rage|J 怒り
+16|script/hideHUD|interface|J インターフェース
+17|script/lock|lock target|J ターゲットロック
+18|script/camera|center camera|J カメラの中央移動
+20|hk_unbind_question|key is already bound to action '%s'. Delete?|J そのキーはすでにアクション %s に割り当て済みです。削除しますか？
+21|hk_delete_hotkey|delete the key bound to action '%s'?|J アクション %s のキー割り当てを削除しますか？
+22|hk_press_a_key|press key|J キーを押してください
+24|opt_page_settings|General|J 全般
+25|opt_page_controls|Controls|J 操作方法
+26|opt_page_keys|Shortcuts|J ショートカット
+27|opt_page_language|Language|J 言語設定
+29|opt_gamma|brightness|J 明るさ
+30|opt_sound_volume|sound volume|J SE音量
+31|opt_music_volume|music volume|J BGM音量
+32|opt_sens|mouse sensitivity|J マウス感度
+34|blood_list_caption|blood|J 流血表現
+35|parallax_list_caption|parallax|J 視差効果
+36|dynlight_list_caption|dynamic light|J 動的光源
+37|video_list_caption|video quality|J 画質
+38|hd_options_button|high(HD 720p)|J 高（HD 720p）
+39|sd_options_button|low(SD 480p)|J 低（SD 480p）
+40|invertX_list_caption|Look: Invert X axis|J 視点： 横軸反転
+41|invertY_list_caption|Look: Invert Y axis|J 視点： 縦軸反転
+42|switchThumb_list_caption|Look: Use left stick|J 視点： 左スティック使用
+43|rumble_list_caption|Vibration|J 振動機能
+45|opt_select_axis|Move selected axis|J 選択した軸を移動
+46|choose_axis|select|J 選択
+47|opt_deadzone|dead zone|J 死角
+48|inverse_0_list_caption|Inverse|J 反転
+49|=gui_pc:48
+50|=gui_pc:48
+51|=gui_pc:48
+53|axis_X_caption|movement X-axis|J 移動　横軸
+54|axis_Y_caption|movement Y-axis|J 移動　縦軸
+55|axis_Z_caption|camera- X-axis|J カメラ　横軸
+56|axis_RotZ_caption|camera Y-axis|J カメラ　縦軸
+57|axis_not_selected|not selected|J 未選択
+59|voice_lang_list_caption|Language(voice)|J 言語設定（ボイス）
+60|text_lang_list_caption|Language(text)|J 言語設定（テキスト）
+61|subtitles_list_caption|Subtitles|J 字幕
+63|skill_tab_spells|Spells|J 呪文
+64|skill_tab_bullets|Bullets|J 弾丸
+65|skill_tab_upgrades|Upgrades|J アップグレード
+66|skill_tab_items|Items|J アイテム
+68|item_btn_learn|^x:A^ Learn|J ^x:A^ 会得
+69|item_btn_bind|^x:A^ Bind|J ^x:A^ キー割り当て
+70|item_btn_use|^x:A^ Use|J ^x:A^ 使用
+71|item_btn_cast|^x:X^ Use|J ^x:X^ 使用
+72|btn_back|^x:B^ Back|J ^x:B^ 戻る
+73|item_bind_header|Select slot for|J スロットを選択：
+74|item_bind_current|Current binding:|J 現在のキー割り当て：
+75|item_slot_select|Select slot: ^x:LS^|J スロット選択： ^x:LS^
+76|item_hotkey_slot3|Use: ^x:Y^ or ^s:script/action3^|J 使用： ^x:Y^ または ^s:script/action3^
+77|item_hotkey_slot4|Use: ^x:B^ or ^s:script/action4^|J 使用： ^x:B^ または ^s:script/action4^
+78|item_hotkey_slot5|Use: ^x:LB^ or ^s:script/action5^|J 使用： ^x:LB^ または ^s:script/action5^
+79|item_hotkey_slot6|Use: ^x:RB^ or ^s:script/action6^|J 使用： ^x:RB^ または ^s:script/action6^
+80|dpad_hotkey_1|Use: ^x:DU^ or ^s:script/shootMode1^|J 使用： ^x:DU^ または ^s:script/shootMode1^
+81|dpad_hotkey_2|Use: ^x:DD^ or ^s:script/shootMode2^|J 使用： ^x:DD^ または ^s:script/shootMode2^
+82|dpad_hotkey_3|Use: ^x:DL^ or ^s:script/shootMode3^|J 使用： ^x:DL^ または ^s:script/shootMode3^
+83|dpad_hotkey_4|Use: ^x:DR^ or ^s:script/shootMode4^|J 使用： ^x:DR^ または ^s:script/shootMode4^

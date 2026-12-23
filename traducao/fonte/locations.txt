@@ -1,0 +1,38 @@
+0|loc_mainmenu|Main menu|J メインメニュー
+1|loc_tutorial|The Ruins I|J 廃墟 I
+2|loc_tample_w|The Sun Temple|J 太陽の寺院
+3|loc_seacost_start|The Abandoned Coast|J 見捨てられた海岸
+4|loc_seacost_second|The Stone Circle|J ストーンサークル
+5|loc_room2|Stairway to Heaven|J 天への階段
+6|loc_ruins_0|The Ruins Above the Sea|J 海上の廃墟
+7|loc_pl_level3|The Fork in the Road|J 分岐路
+8|loc_level55b|Observation Site|J 観測所
+9|loc_pl_level5|The Death Arena|J 死闘場
+10|loc_loc_11_new|The Ruins II|J 廃墟 II
+11|loc_proval|The Great Rift|J 大断層
+12|loc_loc_12|The Stone Alley|J 石畳の路
+13|loc_loc_13|The Seashell|J 貝殻
+14|loc_mega_gate|The Great Gates|J 大いなる門
+15|loc_bridge|The Arched Bridge|J アーチ橋
+16|loc_1new|The Cliffs|J 崖
+17|loc_path_tobtl|The Way to the Temple|J 寺院への道
+18|loc_dark_temple|The Dark Temple|J 闇の寺院
+19|loc_dark_temple_ev|The Dark Temple (evening)|J 闇の寺院（夕方）
+20|loc_loc_14|The Long Descent|J 長き下り道
+21|loc_seacost_start_ev|The Abandoned Coast (evening)|J 見捨てられた海岸（夕方）
+22|loc_seacost_second_ev|The Stone Circle (evening)|J ストーンサークル（夕方）
+23|loc_room2_ev|Stairway to Heaven (evening)|J 天への階段（夕方）
+24|loc_ruins_0_ev|The Ruins Above the Sea (evening)|J 海上の廃墟（夕方）
+25|loc_pl_level3_ev|The Fork in the Road (evening)|J 分岐路（夕方）
+26|loc_level55b_ev|Observation Site (evening)|J 観測所（夕方）
+27|loc_pl_level5_ev|The Death Arena (evening)|J 死闘場（夕方）
+28|loc_loc_11_new_ev|The Ruins II (evening)|J 廃墟 II（夕方）
+29|loc_proval_ev|The Great Rift (evening)|J 大断層（夕方）
+30|loc_loc_12_ev|The Stone Alley (evening)|J 石畳の路（夕方）
+31|loc_loc_13_ev|The Seashell (evening)|J 貝殻（夕方）
+32|loc_mega_gate_ev|The Great Gates (evening)|J 大いなる門（夕方）
+33|loc_mega_gate_zl|The Great Gates (darkness)|J 大いなる門（闇夜）
+34|loc_loc_15|The Entrance to the Castle|J 城の玄関
+35|loc_loc_16|The Two Towers|J 二つの塔
+36|loc_loc_17|The Hall of Columns|J 柱の広間
+37|loc_gotik|Finale|J フィナーレ

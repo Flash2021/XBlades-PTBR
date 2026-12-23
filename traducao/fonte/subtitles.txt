@@ -1,0 +1,124 @@
+0|subtitle/01_game_start/line00|I'm a treasure hunter...|J あたしはトレジャーハンター|R Меня называют охотником за сокровищами.
+1|subtitle/01_game_start/line01|...and frankly, I'm the best there is.|J 自慢じゃないけど スゴ腕の|R Могу без преувеличения добавить, что я лучшая.
+2|subtitle/01_game_start/line02|I've traveled all over the world in search of treasure...|J 世界中を旅して お宝を探してきた|R Я отыскивала среди руин древних городов такие невероятные вещи...
+3|subtitle/01_game_start/line03|and I've found riches beyond imagination.|J そして 想像もできないような財宝を見つけてきた|R ...которые другим геройствующим дилетантам даже не снились!
+4|subtitle/01_game_start/line04|Oh...and I always work alone.|J ちなみに あたしは誰とも組まない|R При этом я всегда работаю одна.
+5|subtitle/01_game_start/line05|Why would I want a partner?|J 相棒なんかいらない|R Прикрываешь им спину, да еще приходится делиться с ними добычей.
+6|subtitle/01_game_start/line06|Psh! I'd have to share the loot.|J ふっ！　お宝を山分けなんてゴメンよ|R Ха, нет уж… спасибо.
+7|subtitle/01_game_start/line07|About a year ago, I found a map...|J 一年前、あたしはある地図を見つけた|R Около года назад мне в руки попала карта.
+8|subtitle/01_game_start/line08|...of some ruins in a crumpled old book... another empty city run down by the passage of time.|J ぼろぼろの古文書から見つけた ある廃墟の地図だった　時の流れとともに崩れ去ろうとしてる よくある無人の古都|R Очередные развалины, еще одно гиблое место, покрытое пылью...
+9|subtitle/01_game_start/line09|But according to legend, hidden in the ruins was an artifact of incredible power.|J でも伝説によれば 遺跡には強烈な力を持つ秘宝が眠ってるらしい|R ...если не считать того, что где-то среди них находится магический артефакт, о котором я раньше не слышала.
+10|subtitle/01_game_start/line10|Centuries ago a powerful god infused the object with all his might.|J 何世紀もの昔 ある神がその秘宝に持てる力の全てを吹き込んだ|R Если верить книгам, много веков назад некое могущественное божество, имя которого кануло в Лету...
+11|subtitle/01_game_start/line11|The book didn't say why he did that...|J なぜそうしたのか 古文書では分からなかった|R ...поместило в артефакт всю свою великую силу. Не очень понятно, правда, зачем это было сделано.
+12|subtitle/01_game_start/line12|...but I think it was because either he had grown tired and wanted to rest...|J でもきっと、その神様は疲れ果てて休みたかったか―|R Возможно, для того чтобы спрятать ее от кого-то... или это божество просто устало от тяжкого бремени власти!
+13|subtitle/01_game_start/line13|...or he was trying to hide his abilities from someone.|J ―自分の力を隠す必要があったんだと思う|R Ха! Вокруг подобных вещей постоянно витают тысячи слухов!
+14|subtitle/01_game_start/line14|No matter what the reason, I'm here for the artifact.|J 理由はどうあれ あたしはそのお宝を探しに来ただけ|R Как бы там ни было, я пришла сюда именно за этим загадочным предметом.
+15|subtitle/01_game_start/line15|If the legend is true, then finding this relic would be a prize beyond imagination.|J 伝説が本当なら 想像を超えるお宝を見つけたことになるはず|R Если артефакт действительно существует и наделен настоящей магической силой - это будет великой находкой.
+16|subtitle/01_game_start/line16|If it's an ancient piece of junk, well, I could always sell it for a hefty price|J ただの古びたゴミだったら 高値で売り飛ばせばいい|R ...а если это очередная высохшая болванка... что ж, я всегда смогу продать ее за немалые деньги.
+18|subtitle/02_meet_light_one/line00|STOP!!!|J 動くな！|R Стой!
+19|subtitle/02_meet_light_one/line01|No one can touch the artifact!|J 何人たりとも秘宝に触れてはならぬ！|R НИКТО не должен прикасаться к этому артефакту!
+20|subtitle/02_meet_light_one/line02|How did you find the temple?|J なぜこの寺院を見つけた？|R Как ты нашла этот храм?
+21|subtitle/02_meet_light_one/line03|How is anyone still alive who knows the way here?|J ここへの道を知る者が なぜ生き残っている？|R Неужели еще остались те, кто знает к нему дорогу?
+22|subtitle/02_meet_light_one/line04|The power it contains is fatal to humans.|J 人間では秘宝の力に耐えられぬ|R Сила, заключенная здесь, смертельна для людей.
+23|subtitle/02_meet_light_one/line05|Go away, before it's too late.|J 去れ　命が惜しくば|R Уходи, пока не поздно.
+24|subtitle/02_meet_light_one/line06|Yeah right!|J お断りよ|R Как бы не так!
+25|subtitle/02_meet_light_one/line07|It was a long journey to this place, and I'm not going back!|J やっとここまでたどり着いて 引き返すなんて真っ平ごめん|R Я проделала долгий путь не для того, чтобы вернуться с пустыми руками!|C Modified
+26|subtitle/02_meet_light_one/line08|Don't do that!|J いかん！|R Не смей!
+27|subtitle/02_meet_light_one/line09|Now I must kill you.|J 死んでもらうしか なさそうだな|R Теперь у меня нет выбора, кроме как убить тебя...
+29|subtitle/06_meet_friend/line00|Are you alright?|J 大丈夫かい？|R Ты в порядке?
+30|subtitle/06_meet_friend/line01|What was that?|J 今の魔法は？|R Что за магия?
+31|subtitle/06_meet_friend/line02|The Light magic.|J 光の魔法|R Магия Света.
+32|subtitle/06_meet_friend/line03|Light magic?|J 光の魔法？|R Магия Света?
+33|subtitle/06_meet_friend/line04|They say there's a powerful artifact...|J うわさでは 光の力を持つ強力な秘宝が―|R Говорят, в этих руинах...
+34|subtitle/06_meet_friend/line05|...containing the Light power, hidden in these mountains.|J ―近くの山に眠ってるらしい|R ...скрыт могущественный артефакт...
+35|subtitle/06_meet_friend/line06|Wait! You said there's an artifact of Light.|J え？　光の秘宝ですって？|R ...таящий в себе силу Света.
+36|subtitle/06_meet_friend/line07|If it's really so powerful, it must be able to lift the curse.|J そんなに強力なら 呪いも解けるんじゃ・・・|R Если он действительно столь могущественен, то наверняка может снимать проклятия...
+37|subtitle/06_meet_friend/line08|Curse? There's a curse on you?|J 呪い？　呪いをかけられたのか？|R На тебя наложили проклятие?
+38|subtitle/06_meet_friend/line09|It seems so...|J みたい・・・|R Похоже на то...
+39|subtitle/06_meet_friend/line10|I've had a run of bad luck lately.|J 最近ツイてないことばっかだし|R Мне ЯВНО не везет в последнее время.
+40|subtitle/06_meet_friend/line11|This is no joke!|J 大変だ！|R Это не шутки!
+41|subtitle/06_meet_friend/line12|Let me help you.|J それなら・・・|R Позволь мне...
+42|subtitle/06_meet_friend/line13|Run! Run!|J 逃げて！　早く！|R Беги!... Беги!...
+44|subtitle/07_meet_dark_one/line00|Go away!|J 逃げろ！|R Уходи!
+45|subtitle/07_meet_dark_one/line01|This isn't your battle.|J 君の出る幕じゃない|R Это... это не твоя битва!
+46|subtitle/07_meet_dark_one/line02|Get out of here!|J 逃げろ|R Уходи!
+47|subtitle/07_meet_dark_one/line03|Ha! What next?|J ふん！　言ってなさい！|R Ха! Еще как моя!
+48|subtitle/07_meet_dark_one/line04|I see you managed to escape from the trap...|J あの罠を抜け出したか|R Я вижу, тебе удалось выбраться из ловушки.
+49|subtitle/07_meet_dark_one/line05|...with the help of this troublesome boy.|J この厄介な男のおかげで だがな|R Конечно же, не без помощи нашего храброго друга…
+50|subtitle/07_meet_dark_one/line06|That's fine! I have a lot of other ways to kill human!|J 結構！　人ひとり殺す手段など 他にいくらでもある|R Но ничего, у меня ещё много средств убить человека!|C Modified
+51|subtitle/07_meet_dark_one/line07|Yes! Yes!|J そうだ！|R Да! Да!
+52|subtitle/07_meet_dark_one/line08|Perfect!|J 完璧だ！|R Прекрасно!
+53|subtitle/07_meet_dark_one/line09|Unleash your fury!|J 怒りを解き放て|R Дай волю своей ярости!
+54|subtitle/07_meet_dark_one/line10|Let it destroy you from within!|J 自らを破滅へ導け|R Пусть она уничтожит тебя изнутри!
+55|subtitle/07_meet_dark_one/line11|Ha-ha-ha!|J うわははは・・・|R Ха-Ха!
+56|subtitle/07_meet_dark_one/line12|The Dark power...|J 闇の力・・・|R Сила Тьмы...
+57|subtitle/07_meet_dark_one/line13|It's a pity...|J あわれよのう・・・|R Жаль...
+58|subtitle/07_meet_dark_one/line14|I'll have to kill you on my own!|J 我が手を下すしかないようだ|R Придётся убить тебя... САМОМУ!
+60|subtitle/08_dark_one_escape/line00|A-ha!|J はは！|R Ага!
+61|subtitle/08_dark_one_escape/line01|Cower in fear for your end is at hand!|J おびえるがいい 己の最期に！|R Струсил! Тебе конец!
+62|subtitle/08_dark_one_escape/line02|The Light always overcomes The Dark!|J 光は闇を凌駕するもの|R Свет всегда побеждает Тьму!
+63|subtitle/08_dark_one_escape/line03|Your time is over!|J 奴もこれでお終いだ！|R Настал твой последний час!
+64|subtitle/08_dark_one_escape/line04|Wait!|J 待って！|R Постой!...
+66|subtitle/09_dark_temple/line00|YES!|J おお！|R Наконец!
+67|subtitle/09_dark_temple/line01|After centuries of tortured waiting...|J 何世紀もの責め苦に耐え―|R После стольких веков томительного ожидания...
+68|subtitle/09_dark_temple/line02|...my power will be returned to me!|J ―我が力はこの手に戻った！|R ...моя сила снова вернется ко мне!
+69|subtitle/09_dark_temple/line03|And who helped me?|J だが我を救ったのは？|R И кто мне в этом помог?
+70|subtitle/09_dark_temple/line04|A wretched human!|J 卑しき人間だ！|R Жалкий человечишка!
+71|subtitle/09_dark_temple/line05|Ha-ha-ha...|J はははは・・・|R Ха-ха-ха!
+72|subtitle/09_dark_temple/line06|No!|J バカね！|R Нет!
+73|subtitle/09_dark_temple/line07|You've proclaimed victory too soon.|J 勝ったと思ったら大間違い|R Что-то ты рано празднуешь победу.
+74|subtitle/09_dark_temple/line08|You ran away last time like a frightened coward.|J こないだは負け犬みたいに逃げ出したくせに|R Совсем недавно, помнится, ты убегал, поджав хвост
+75|subtitle/09_dark_temple/line09|We finish this thing! Here and now!|J 今ここで決着をつけましょ！|R ... как дворовая шавка!
+77|subtitle/10_curse_transfer/line00|No!|J 駄目だ！|R Нет!
+78|subtitle/10_curse_transfer/line01|Wake up.|J 目覚めよ|R Проснись.
+79|subtitle/10_curse_transfer/line02|Wake up!|J 目覚めよ！|R Проснись!
+80|subtitle/10_curse_transfer/line03|Stay away from me!|J 近寄るな！|R Не подходи ко мне!
+81|subtitle/10_curse_transfer/line04|What?|J どうしたの？|R Что случилось?
+82|subtitle/10_curse_transfer/line05|I've defeated the enemy...|J あたしは敵を倒して―|R Враг повержен...
+83|subtitle/10_curse_transfer/line06|...and am free from the curse!|J ―呪いも解けた|R ...я освободилась от проклятия.
+84|subtitle/10_curse_transfer/line07|It's over.|J 終わったの|R Все кончено.
+85|subtitle/10_curse_transfer/line08|I've won!|J 勝ったのよ！|R Мы победили!
+86|subtitle/10_curse_transfer/line09|You...|J 君は・・・|R Ты…
+87|subtitle/10_curse_transfer/line10|What have you done?|J なんてことをしてくれた|R Что ты наделала!
+88|subtitle/10_curse_transfer/line11|Keep away from me!|J 近づくな！　確かに君は闇の力を振りほどいた　でもその力はどうなったと思う？　風と共に消え去った？　違う！|R Не подходи!
+89|subtitle/10_curse_transfer/line12|You're saying it's all over...|J 終わっただなんて|R Ты даже не понимаешь, что сотворила со мной...
+90|subtitle/10_curse_transfer/line13|...when you don't even understand...|J 自分のしでかしたことも―|R ...и говоришь...
+91|subtitle/10_curse_transfer/line14|...what you've done.|J ―知らないで|R ...что все кончено!
+92|subtitle/10_curse_transfer/line15|Of course you got rid of the dark power.|J 確かに君は闇の力を振りほどいた|R Ты-то, конечно, избавилась от темной силы! Да!
+93|subtitle/10_curse_transfer/line16|But what do you think happened to it?|J でもその力はどうなったと思う？|R Но куда, ты думаешь, она делась?
+94|subtitle/10_curse_transfer/line17|Do you think it simply disappeared with the wind?|J 風と共に消え去った？|R Думаешь ли ты, что она просто испарилась в воздухе... или ее унес ветер? В никуда?
+95|subtitle/10_curse_transfer/line18|No!|J 違う！|R Нет!
+96|subtitle/10_curse_transfer/line19|Listen...Calm down...|J ちょっと・・・落ち着いて・・・|R Послушай... успокойся...
+97|subtitle/10_curse_transfer/line20|We'll fix it somehow...|J 二人でどうにかできるよ・・・|R Мы все уладим...
+98|subtitle/10_curse_transfer/line21|No! It has to go somewhere!|J 無理だ！　力はどこかに行ったはずだ！|R Нет!
+99|subtitle/10_curse_transfer/line22|Leave me alone!|J 消えてくれ！|R Оставь меня...
+100|subtitle/10_curse_transfer/line23|You'll be damned!!!|J 苦しむがいい！|R Будь ты ПРОКЛЯТА!
+102|subtitle/11_dark_one_again/line00|You're still alive?|J まだ生きてたの？|R Ты все ещё жив...
+103|subtitle/11_dark_one_again/line01|I wonder how many times am I going to have to kill you?|J いったい何度倒せばいいわけ？|R Интересно... сколько раз мне придется расправляться с тобой?
+104|subtitle/11_dark_one_again/line02|I mean, I don't mind having a little fun...|J 別にお遊びはイヤじゃないけど―|R В общем-то, я всегда не прочь позабавиться...
+105|subtitle/11_dark_one_again/line03|...but there must be limits.|J ―限度ってものがあるでしょ|R ...но всему есть предел.
+106|subtitle/11_dark_one_again/line04|Believe me...|J ふん・・・|R О, поверь...
+107|subtitle/11_dark_one_again/line05|...you're far from being my first stubborn rival.|J しつこい敵は貴様が初めてではない|R ...ты далеко не первый столь дерзкий противник.
+108|subtitle/11_dark_one_again/line06|In the past many have tried to destroy me...|J これまで多くの者が我に挑んできた|R Многие пытались меня уничтожить...
+109|subtitle/11_dark_one_again/line07|...and now they serve me! Ha-ha-ha!|J だが今は皆 我がしもべよ！　ははははは！|R ...теперь они служат МНЕ!... Ха-ха-ха!
+110|subtitle/11_dark_one_again/line08|It's a shame you can't win a battle on your own.|J 一人じゃ勝てないなんてみっともないね|R Да-да, без помощников тебе явно не обойтись.
+111|subtitle/11_dark_one_again/line09|After all, good help is hard to find, and I've, done away with your help.|J いい助っ人はそう見つかるもんじゃないけど あんたを助ける気はないよ|R Я в этом уже убедилась.
+112|subtitle/11_dark_one_again/line10|Then it's just the two of us...|J では一対一の対決だ|R Зато ТВОЙ друг...
+113|subtitle/11_dark_one_again/line11|...because your friend is no longer able to help you.|J 貴様を助ける者は最早おらぬのだからな|R ...тебе уже не поможет!
+115|subtitle/13_dark_friend_escape/line00|It's the curse!|J 呪いが！|R Это всё проклятие!
+116|subtitle/13_dark_friend_escape/line01|It's returned!|J 戻ってきたんだ！|R Очнись!
+117|subtitle/13_dark_friend_escape/line02|Where's your light magic?|J 光の魔法はどうしたの！|R Где твоя магия Света?
+118|subtitle/13_dark_friend_escape/line03|The Dark...|J 闇・・・|R Тьма...
+119|subtitle/13_dark_friend_escape/line04|The Dark is much stronger than the Light...|J 闇は光を遥かにしのぐ・・・|R Тьма гораздо сильнее Света...
+120|subtitle/13_dark_friend_escape/line05|Soon, all the world will plunge into darkness.|J まもなく世界は闇へと堕ちる・・・|R Скоро весь мир погрузится во Тьму!
+122|subtitle/14_before_final_battle/line00|You can't stop me!|J 我は止められぬ|R Тебе не остановить меня.
+123|subtitle/14_before_final_battle/line01|Nothing can stop The Dark!|J 闇は止められぬ|R Ничто не может остановить Тьму!
+124|subtitle/14_before_final_battle/line02|But still...|J でもあたしは―|R И всё же..
+125|subtitle/14_before_final_battle/line03|I'll try...|J 諦めない|R Я попытаюсь.
+126|subtitle/14_before_final_battle/line04|The Dark is even beyond death's reach!|J 闇は死をも寄せつけぬ！|R Даже смерть меня не остановит!
+127|subtitle/14_before_final_battle/line05|I wouldn't be so sure of that...|J それはどうかしらね|R Я бы не была так в этом уверена.
+128|subtitle/14_before_final_battle/line06|Then try!|J 試すがいい！|R Тогда попробуй!
+130|subtitle/15_bad_ending/line00|If only...(SNIFF)|J もし・・・|R Если бы...
+131|subtitle/15_bad_ending/line01|If only I could start over...|J もし時が戻るなら・・・|R Если бы можно было начать всё заново...
+132|subtitle/15_bad_ending/line02|I'd find another way...|J 別の手を探してた・・・|R Я бы поступила иначе!
+133|subtitle/15_bad_ending/line03|I would have done something different...|J 違う方法を選んでた・・・|R Я бы нашла какой-нибудь способ!

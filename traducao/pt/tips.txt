@@ -1,0 +1,20 @@
+0|Com a mira travada em um inimigo, mova o direcional da câmera para Ayumi rolar para o lado e desviar.
+1|Magias como 'Lâminas de Fogo' imbuem as espadas e as balas de Ayumi com magia elemental, permitindo atingir inimigos imunes ao aço.
+2|A melhor maneira de desviar das bolas de fogo inimigas é pular por cima delas.
+3|Você pode lançar projéteis mágicos (Bola de Fogo, Bola das Trevas) enquanto está no ar.
+4|Junte fragmentos de artefato para liberar melhorias poderosas.
+5|Quando você destrói as estátuas, às vezes aparecem almas escondidas e artefatos.
+6|Quando você volta a um lugar de onde saiu, os monstros já reapareceram. Acabe com eles e junte ainda mais almas.
+7|Os bônus e fragmentos de artefato já coletados não reaparecem quando você volta a um lugar já visitado.
+8|Os modos Tiro Furioso e Balas Furiosas gastam a fúria de Ayumi. Os outros, não.
+9|Alguns inimigos são imunes a certos tipos de dano. Se tiver dificuldade com um monstro ou chefe, consulte o Bestiário no menu de pausa.
+10|Termine o jogo uma vez para liberar o modo Pro.
+11|Use itens quando estiver em apuros.
+12|Destrua todos os geradores para impedir que os monstros reapareçam.
+13|Escolha com cuidado as magias que vai aprender. Algumas são poderosas o bastante para mudar para sempre o destino de Ayumi.
+14|Derrotar monstros em sequência sem ser atingido aumenta o contador de golpes e a quantidade de almas que os corpos deles soltam.
+15|Derrotar inimigos em sequência é a maneira mais rápida de acumular fúria.
+16|Algumas partes da ilha não têm saída. Se não encontrar uma passagem, volte pelo caminho de onde veio.
+17|Você pode usar as magias direto do livro de habilidades, sem atribuir cada uma a um botão de ação.
+18|Pressione Mover ou Mover+Pular para saltar para longe dos inimigos.
+19|Você não acumula fúria enquanto está na Forma das Trevas ou na Forma da Luz.

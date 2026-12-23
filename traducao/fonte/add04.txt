@@ -1,0 +1,10 @@
+0|loc_arena_1|Underground Hall|J 地下広間
+1|loc_arena_2|Dungeon|J 地下迷宮
+2|loc_gblades|Deadly Passage|J 死の通路
+3|loc_gblades_ev|Deadly Passage (evening)|J 死の通路（夕方）
+4|loc_millstone_blades|Blades of Death|J 死の刃
+5|loc_millstone_blades_ev|Blades of Death (evening)|J 死の刃（夕方）
+7|loc_serpentinous_road|Serpentinous Road|J 蛇紋石の道
+8|loc_sky_islands_1|Sky Islands|J 空の列島
+9|loc_sky_islands_2|Temple in the Sky|J 空の寺院
+11|tut_salto_1|Use Forward, Forward+Jump to avoid blades.|J 前、前+ジャンプで刃をよけます。

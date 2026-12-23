@@ -1,0 +1,9 @@
+0|Almas coletadas:
+1|Objetos destruídos:
+2|Tesouros encontrados:
+3|Fragmentos de artefato:
+4|Golpes recebidos:
+5|Monstros derrotados:
+6|Total de monstros:
+7|Bônus de dificuldade:
+8|Bônus de almas:

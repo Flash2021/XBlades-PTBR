@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+bruto/
+saida/
+teste/
+*.fsb
+*.fev
+*.ogg
+*.vromfs.bin
+launcher.dat

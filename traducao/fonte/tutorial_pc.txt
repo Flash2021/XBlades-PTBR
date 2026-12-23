@@ -1,0 +1,13 @@
+0|tut_move_msg|Begin your quest for the artifact.\n Use ^k:WASD^ keys or ^x:LS^ to move.|J 秘宝探しの旅を始めましょう。\n ^k:WASD^ キーまたは ^x:LS^ で移動します。
+1|tut_jump_msg|Continue your search for the aritfact.\n Use ^s:tps/jump^ or ^x:A^ to jump.|J 秘宝探しを続けましょう。\n ^s:tps/jump^ または ^x:A^ でジャンプします。
+2|tut_dbl_jump_msg|You need to find the artifact.\n Press the ^s:tps/jump^  or ^x:A^ while jumping to jump higher.|J 秘宝を見つけねばなりません。\nジャンプ中に ^s:tps/jump^  または ^x:A^ を押すと、通常より高くジャンプします。
+3|tut_fight_msg|Ambush! \n Use the ^s:tps/fire_primary^  or ^x:X^ to attack.|J 待ち伏せです！\n ^s:tps/fire_primary^ または ^x:X^ で攻撃してください。
+4|tut_shoot_msg|The sixwinged are beyond your reach.\n Use the ^s:tps/fire_secondary^ or ^x:RT^ to shoot.|J 六翼虫には攻撃が届きません。\n ^s:tps/fire_secondary^ または ^x:RT^ で射撃してください。
+5|tut_open_skillbook_msg|Press ^k:ESC^ or ^x:BACK^ to open the skills menu.\n Learn the "Earthquake" skill and bind it to one of the action buttons.|J ^k:ESC^ または ^x:BACK^ でスキルメニューが開きます。\n「アースクエイク」のスキルを会得して、いずれかのアクションボタンに割り当ててください。
+6|tut_close_skillbook_msg|Press ^k:ESC^ or ^x:BACK^ to close the skills menu.|J ^k:ESC^ または ^x:BACK^ でスキルメニューを閉じます。
+7|tut_buy_earthquake_skill_msg|Learn the "Earthquake" skill.|J 「アースクエイク」のスキルを会得してください。
+8|tut_setup_earthquake_skill_msg|Bind "Earthquake" to one of the action buttons.|J 「アースクエイク」をいずれかのアクションボタンに割り当ててください。
+9|tut_use_earthquake_skill_msg|Attack to gain rage and use "Earthquake" ,\n when rage scale is half filled.|J 攻撃を行って怒りをためると、「アースクエイク」が使えます。\n怒りメーターが半分までたまった時点で使用可能です。
+10|tut_use_fireball_msg|The ice elementalis are only vulnerable to fire magic ,\n bullets and blades are useless against them. Use "Fireball" .\n (Press ^k:ESC^ or ^x:BACK^ to open the skills menu).|J 氷の精霊の唯一の弱点は火炎魔法です。\n弾丸や剣での攻撃は受け付けません。「ファイアボール」を使いましょう\n（ ^k:ESC^ または ^x:BACK^ でスキルメニューが開きます）。
+11|tut_move_on_msg|You need to continue searching for the artifact.|J このまま秘宝探しを続けねばなりません。
+12|tut_destract_msg|These sarcophagi look suspicious. They may contain something valuable.\nDestroy them with blades!|J ここの棺には何かありそうです。貴重品が収められているかもしれません。\n剣で破壊してみてください。

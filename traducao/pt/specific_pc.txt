@@ -1,0 +1,6 @@
+0|Sim
+1|Não
+2|^x:A^ Sim
+3|^x:B^ Não
+4|^x:A^ OK
+6|Quer manter as novas configurações de vídeo? Se você não clicar em OK em 15 segundos, o jogo será fechado e as configurações anteriores serão restauradas. 

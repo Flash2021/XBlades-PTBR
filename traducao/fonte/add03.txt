@@ -1,0 +1,18 @@
+0|menu_very_easy|EASY|J イージー
+1|save_very_easy|Easy|J イージー
+2|always_run_list_caption|Always Run|J 常に走る
+3|tps/run_mode|Run|J 走る
+4|opt_speech_volume|Speech volume|J 会話音量
+6|texquality_list_caption|Texture quality|J テクスチャ品質
+7|high_options_button|high|J 高
+8|medium_options_button|medium|J 中
+9|low_options_button|low|J 低
+11|useHdr_list_caption|HDR|J HDR
+12|fake_options_button|Yes|J オン
+13|none_options_button|No|J オフ
+15|need_restart|You need to restart game to apply changes.|J 変更を反映させるには\tゲームを再起動してください。
+17|skill_tab_map|Map|J マップ
+19|shop_buySkill_disc|Ancient scroll will be used!|J 古の巻物
+21|tut_combo_2|This monster can only be damaged using Shooting Upgrade Level 3.|J このモンスターに\tダメージを与えるには、\t射撃アップグレードが\tレベル3に\t到達している\t必要があります。
+22|tut_learn|Learned new skill:|J 新スキルを会得：
+23|tut_sm_1|These monsters can only be hurt using|J これらのモンスターに\tダメージを与えるには、\t以下を使う必要があります：

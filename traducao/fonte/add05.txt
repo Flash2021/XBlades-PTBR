@@ -1,0 +1,6 @@
+0|armor/standard_title|Standard costume|J 標準コスチューム
+1|armor/standard_descr|My Basic Threads. They don't do anything special, but they sure look good.|J 基本の衣裳。\t特殊な効果はないけど、\tイカしてるでしょ？
+2|armor/suit_title|Regeneration costume|J 回復コスチューム
+3|armor/suit_descr|My "Feel Good" Costume. I love wearing it when I need a good pick me upper.|J 元気の出るコスチューム。\tあたしの大好きな服よ。\tいい服着てると、\t気分もアガるもんね。
+4|armor/armor_title|Armored costume|J 武装コスチューム
+5|armor/armor_descr|My “Monster Proof” Outfit. When I really want to kick butt and take some names!|J モンスターの攻撃も\tへっちゃらな装備。\tブチ切れて\t大暴れしたいときに\tもってこいよ。

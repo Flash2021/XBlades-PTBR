@@ -1,0 +1,20 @@
+0|tips/tip0|Moving the camera stick when locking on a target allows Ayumi to perform side rolls that evade enemies.|J 敵に\tロックオンした\t状態で\tカメラスティックを\t動かすと、\t横転して\t敵を\t回避\tできます。
+1|tips/tip2|Spells like 'Fire Blades' imbue Ayumi's swords and bullets with Elemental magic, allowing her to hit enemies that are immune to steel.|J 「ファイアブレード」等の\t呪文を\t使うと、\tアユミの\t剣や\t弾丸に\t元素魔法を\t吹き込めます。\tこれにより、\t鋼の武器が\t無効な\t敵を\t攻撃できます。
+2|tips/tip3|Best way to evade enemy fireballs is jumping over them.|J 敵の\t火炎球を\t避ける\t一番の方法は、\tジャンプで\t飛び越えることです。
+3|tips/tip4|You can cast magic missiles (Fireball, Darkball) while in the air.|J 射出系の\t魔法（ファイアボール、ダークボール）は、\t空中にいる間も\t使えます。
+4|tips/tip5|Collect artifact parts to get powerful upgrades.|J 秘宝の\tかけらを\t集めると、\t強力な\tアップグレードが\t有効になります。
+5|tips/tip6|Destroy statues to gather more souls and find hidden artifacts.|J 像を\t破壊すると、\t隠しソウルや\t秘宝が\t出現する\t場合があります。
+6|tips/tip7|When you revisit a location, it's filled with monsters again. You can use that to gather more souls.|J いったん\t離れた場所を\t再び\t訪れると、\tモンスターが\t再出現しています。\tモンスターを\t倒して、\tソウルを\tさらに\t集めましょう。
+7|tips/tip8|Collected bonuses and artifact parts will not reappear when you return to a place you've already visited.|J 回収した\tボーナスや\t秘宝のかけらは、\t後で\t同じ場所に\t戻ってきても\t再出現しません。
+8|tips/tip9|Furious Shooting and Furious Bullets modes spend Ayumi's rage, others don't.|J 激射\tおよび\t激弾モードは\t怒りを\t消費します。\t他のモードでは\t消費しません。
+9|tips/tip10|Some enemies are immune to some kinds of damage. Check Bestiary in the pause menu if you have troubles with some specific monsters or bosses.|J 敵の\t中には、\t特定の\t攻撃が\t無効な\tものもいます。\t特定の\tモンスターや\tボスキャラに\t苦戦している\t場合は、\tポーズメニューから\tモンスター情報を\t確認してみましょう。
+10|tips/tip11|Finish the game once to unlock Pro mode.|J ゲームを\t一度\tクリアすると、\tプロモードが\t選択可能に\tなります。
+11|tips/tip12|Use Items when you're in trouble.|J 困ったときは\tアイテムを\t使ってみましょう。
+12|tips/tip13|Destroy all Generators to prevent monsters from respawning.|J 生成装置を\t全て\t破壊すると、\tモンスターが\t再出現しなくなります。
+13|tips/tip14|Choose which spells to learn carefully, some are powerful enough to change Ayumi's fate forever.|J 会得する\t呪文は\t慎重に\t選びましょう。\tアユミの\t運命を\t変えてしまうほどの\t強力な\t呪文も\t存在します。
+14|tips/tip15|Keep slashing monsters without getting hurt to increase the hit counter and get more souls from their bodies.|J 攻撃を\t受けずに\tモンスターを\t倒し続けると、\tヒットカウンターが\t上昇し、\t死体から\t得られる\tソウルの\t量が\t増加します。
+15|tips/tip16|Slashing through enemies is the fastest way to gain rage.|J 敵を\t倒し続けると、\t怒りは\t最も\t早く\tたまります。
+16|tips/tip17|Some parts of the island are dead ends. Retrace your steps back if you have trouble finding a doorway.|J 島の\t一部地域には、\t行き止まりの\t場所が\tあります。\t出口が\t見つからない\t場合は、\tもと来た道を\t引き返しましょう。
+17|tips/tip1|You can use spells from the skill book without binding them to action buttons.|J 呪文は、\tアクションボタンに\t割り当てて\tいなくても\tスキルの書から\t使用できます。
+18|tips/tip18|Press Move, Move+Jump to jump away from enemies.|J 移動、\t移動+ジャンプで、\t敵の\tもとから\t跳び去れます。
+19|tips/tip19|You don't gain rage while in Dark or Light form.|J 闇の形態、\t光の形態を\t取っているときは、\t怒りが\tたまりません。

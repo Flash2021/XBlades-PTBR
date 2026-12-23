@@ -1,0 +1,79 @@
+0|skill_None|(empty)|J （なし）
+2|skill_FastAttack|ATTACK|J 攻撃
+3|sdesc_FastAttack|Attack with the Gunblades.|J ガンブレードによる攻撃。
+4|skill_Shoot|SHOOTING|J 射撃
+5|sdesc_Shoot|The basic firing mode of the Gunblades.|J ガンブレードでの基本射撃モード。
+6|skill_TwohandedShoot|Dual-fisted shooting|J 二丁拳銃
+7|sdesc_TwohandedShoot|One hand shoots straight ahead while the other fires in the selected direction.|J 片方の手では真っ直ぐに、\tもう片方の手では\t選択した方向に\t射撃。
+8|skill_MightyGroundStrike|EARTHQUAKE|J アースクエイク
+9|sdesc_MightyGroundStrike|A special skill that knocks down all nearby enemies. Does not affect flying creatures.|J 付近の敵全てをダウンさせる\t特殊スキル。\t空中の生物には無効。
+10|skill_RageOfFire|FIRE RAGE|J ファイアレイジ
+11|sdesc_RageOfFire|A fiery explosion burns all nearby enemies.|J 炎渦巻く大爆発で、\t付近の敵全てを\t焼き尽くす。
+12|skill_IceRain|ICE FLOWER|J アイスフラワー
+13|sdesc_IceRain|Ice crystals rise up from the earth and freeze all nearby enemies.|J 氷のクリスタルが\t地面から突き出て、\t付近の敵全てを\t凍てつかせる。
+14|skill_FlashingSword|SPARKLING SWORD|J スパークリングソード
+15|sdesc_FlashingSword|A special skill that enables Ayumi to throw an enemy high in the air, where he can be slashed to pieces.|J 敵を空高く放り上げ、\t空中で\t徹底的に\t切り刻むことができる\t特殊スキル。
+16|skill_ItemHeal|HEALING|J ヒーリング
+17|sdesc_ItemHeal|Replenishes Ayumi's stamina.|J アユミのスタミナが回復。
+18|skill_Fireball|FIREBALL|J ファイアボール
+19|sdesc_Fireball|Shoots a fireball toward a target. It explodes, burns and knocks down enemies.|J ターゲットに火炎球を発射。\t命中時に爆発し、\t敵を焼き焦がして\tダウンさせる。
+20|skill_IceNeedle|ICE ARROW|J アイスアロー
+21|sdesc_IceNeedle|The ice arrow freezes its targets. Blades and "Earthquake" are especially effective against frozen enemies.|J 氷の矢が\tターゲットを凍てつかせる。\t凍りついた敵には、\t刀剣攻撃と\t「アースクエイク」が\t特に有効。
+22|skill_Lightning|LIGHTNING|J ライトニング
+23|sdesc_Lightning|Shoots a lightning strike toward a target.|J ターゲットに電撃を放ち\t攻撃する。
+24|skill_ChainLightning|LIGHTNING RANGE|J ライトニングレンジ
+25|sdesc_ChainLightning|Similar to Lightning, it strikes out. But after it hits a target, it ricochets several times to hit any enemies left in the area.|J ライトニングと同様の\t攻撃呪文だが、\tターゲットに命中後、\t数回ほど跳ね返って\t周囲の敵も\t攻撃する。
+26|skill_RayOfLight|RAY OF LIGHT|J レイ・オブ・ライト
+27|sdesc_RayOfLight|A blast of Light magic strikes the target.|J 強烈な光魔法が\tターゲットを襲う。
+28|skill_MadGuns|FURIOUS SHOOTING|J 激射
+29|sdesc_MadGuns|Allows Ayumi to shoot twice as fast, but spends her rage. If there isn't enough rage, it fires normal bullets.|J 怒りを消費して\t通常の二倍のスピードで\t弾を撃ちだす。\t怒りが不足している場合は、\t通常射撃となる
+30|skill_MadBullets|FURIOUS BULLETS|J 激弾
+31|sdesc_MadBullets|Similar to Furious Shooting, but bullets pierce enemies and ricochet wildly.|J 激射と同様のスキルだが、\t撃った弾は\t敵を貫通し、\t跳ね返りながら\t飛んでいく。
+32|skill_FireBuff|FIRE BLADES|J ファイアブレード
+33|sdesc_FireBuff|Adds the magic of fire to Ayumi's attacks and bullets.|J アユミの攻撃と射撃に\t炎属性を付与する。
+34|skill_ElectroBuff|LIGHTNING BLADES|J ライトニングブレード
+35|sdesc_ElectroBuff|Adds the magic of lightning to attacks and bullets.|J アユミの攻撃と射撃に\t雷属性を付与する。
+36|skill_LightBuff|LIGHT BLADES|J ライトブレード
+37|sdesc_LightBuff|Adds the magic of Light to attacks and bullets.|J アユミの攻撃と射撃に\t光属性を付与する。
+38|skill_InstantMove|TELEPORTATION|J テレポーテーション
+39|sdesc_InstantMove|Instantly moves Ayumi to another location, allowing her to escape entrapment or avoid danger.|J 一瞬で\t離れた場所に\t移動し、\t危険を回避することができる。
+40|skill_InstantStrike|THROUGH STRIKE|J スルーストライク
+41|sdesc_InstantStrike|Teleportation combined with a deadly strike.|J テレポーテーションに\t強烈な攻撃を\t加えたもの。
+42|skill_InstantAirStrike|PIERCING STRIKE|J ピアシングストライク
+43|sdesc_InstantAirStrike|Allows Ayumi to jump very high and deliver a lethal blow to an enemy.   Especially effective against flying enemies.|J 上空高く跳び上がり、\t敵に致命的な\t打撃を与える。\t飛行型の敵に対し\t特に有効。
+44|skill_DarkBlast|DARKBALL|J ダークボール
+45|sdesc_DarkBlast|When a charge of Dark magic strikes a target, it explodes and knocks down the creature.|J 闇魔法の力が\tターゲットを襲う。\t命中時に爆発し、\t相手をダウンさせる。
+46|skill_RageOfDarkness|DARK RAGE|J ダークレイジ
+47|sdesc_RageOfDarkness|An explosion of Dark magic strikes all nearby enemies.|J 闇魔法が\t爆発を引き起こし、\t付近の敵全てを\t攻撃する。
+48|skill_DarkForm|DARKFORM|J ダークフォーム
+49|sdesc_DarkForm|A transition to the Dark form. Allows Ayumi to move and attack faster.|J アユミが\t闇の形態に\t変化する。\t移動速度、攻撃速度が\tアップする。
+50|skill_LightForm|LIGHTFORM|J ライトフォーム
+51|sdesc_LightForm|A transition to the Light form. Allows Ayumi to move and attack faster.|J アユミが\t光の形態に\t変化する。\t移動速度、攻撃速度が\tアップする。
+52|skill_FlashOfLight|FLASH OF LIGHT|J フラッシュ・オブ・ライト
+53|sdesc_FlashOfLight|A flash of Light magic burns all nearby enemies.|J 付近の敵全てを\t光で焼き尽くす魔法。
+54|skill_ItemHealMax|MAX HEALING|J マックスヒーリング
+55|sdesc_ItemHealMax|Replenishes Ayumi's stamina to full.|J アユミのスタミナが完全回復する。
+56|skill_ItemRage|RAGE|J レイジ
+57|sdesc_ItemRage|Replenishes Ayumi's rage.|J アユミの怒りが回復する。
+58|skill_ItemRageMax|MAX RAGE|J マックスレイジ
+59|sdesc_ItemRageMax|Replenishes Ayumi's rage to full.|J アユミの怒りが完全回復する。
+60|skill_WideShoot|WIDE SHOT|J 掃射
+61|sdesc_WideShoot|Allows Ayumi to perform widespread shots.|J 広範囲に向けて射撃する。
+62|skill_MegaShot|MEGA SHOT|J 大射撃
+63|sdesc_MegaShot|Charge and fire huge bullets.|J 巨大な弾丸を装填、発射する。
+64|skill_WideShoot2|IMPROVED WIDE SHOT|J 掃射アップ
+65|sdesc_WideShoot2|Allows Ayumi to perform improved widespread shots.|J 「掃射」の強化版。
+66|skill_MegaShot2|IMPROVED MEGA SHOT|J 大射撃アップ
+67|sdesc_MegaShot2|Reduces charge time.|J 弾丸の装填時間が早くなる。
+68|skill_Regeneration1|REGENERATION UPGRADE 1|J 回復アップグレード １
+69|sdesc_Regeneration1|Ayumi's health regenerates faster.|J 体力の回復速度が上昇。
+70|skill_Regeneration2|REGENERATION UPGRADE 2|J 回復アップグレード 2
+71|=skills:69
+72|skill_Regeneration3|REGENERATION UPGRADE 3|J 回復アップグレード 3
+73|=skills:69
+74|skill_FormTime1|SPECIAL FORM UPGRADE 1|J 特殊形態アップグレード 1
+75|sdesc_FormTime1|Ayumi's light/dark form lasts longer.|J 光の形態、闇の形態の\t持続時間が\t長くなる。
+76|skill_FormTime2|SPECIAL FORM UPGRADE 2|J 特殊形態アップグレード 2
+77|=skills:75
+78|skill_FormTime3|SPECIAL FORM UPGRADE 3|J 特殊形態アップグレード 3
+79|=skills:75

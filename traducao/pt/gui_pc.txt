@@ -1,0 +1,72 @@
+0|Avançar
+1|Recuar
+2|Esquerda
+3|Direita
+4|Pular
+5|Ação 1
+6|Ação 2
+7|Ação 3
+8|Ação 4
+9|Ação 5
+10|Ação 6
+11|Tiro 1
+12|Tiro 2
+13|Tiro 3
+14|Tiro 4
+15|Fúria
+16|Interface
+17|Travar mira
+18|Centralizar câmera
+20|A tecla já está atribuída à ação '%s'. Apagar?
+21|Apagar a tecla atribuída à ação '%s'?
+22|Pressione uma tecla
+24|Geral
+25|Controles
+26|Atalhos
+27|Idioma
+29|Brilho
+30|Volume dos efeitos
+31|Volume da música
+32|Sensibilidade do mouse
+34|Sangue
+35|Paralaxe
+36|Luz dinâmica
+37|Qualidade de vídeo
+38|alta (HD 720p)
+39|baixa (SD 480p)
+40|Visão: inverter eixo X
+41|Visão: inverter eixo Y
+42|Visão: usar direcional esquerdo
+43|Vibração
+45|Mova o eixo selecionado
+46|selecionar
+47|Zona morta
+48|Inverter
+53|Eixo X do movimento
+54|Eixo Y do movimento
+55|Eixo X da câmera
+56|Eixo Y da câmera
+57|Não selecionado
+59|Idioma (voz)
+60|Idioma (texto)
+61|Legendas
+63|Magias
+64|Balas
+65|Melhorias
+66|Itens
+68|^x:A^ Aprender
+69|^x:A^ Atribuir
+70|^x:A^ Usar
+71|^x:X^ Usar
+72|^x:B^ Voltar
+73|Espaço para
+74|Atribuição atual:
+75|Selecionar espaço: ^x:LS^
+76|Usar: ^x:Y^ ou ^s:script/action3^
+77|Usar: ^x:B^ ou ^s:script/action4^
+78|Usar: ^x:LB^ ou ^s:script/action5^
+79|Usar: ^x:RB^ ou ^s:script/action6^
+80|Usar: ^x:DU^ ou ^s:script/shootMode1^
+81|Usar: ^x:DD^ ou ^s:script/shootMode2^
+82|Usar: ^x:DL^ ou ^s:script/shootMode3^
+83|Usar: ^x:DR^ ou ^s:script/shootMode4^

@@ -1,0 +1,190 @@
+0|Continue correndo! Você não pode escapar!
+1|Vou lhe ensinar bons modos!
+2|Parece que você não entende a gravidade da situação, garota.
+3|Você quer me enfurecer?
+4|Nada do que você fizer adianta! Eu sou imortal!
+5|Ai, que lindo... Mas até fogos de artifício são melhores.
+6|Não sei quem você é, mas não me atrapalhe!
+7|Nossa, você é duro na queda...
+8|Me derrotar é impossível.
+9|O orgulho humano precisa ser esmagado!
+10|Um humano pretende desafiar um deus?
+11|Ha, ha, ha!
+12|Tá, tá. Cão que ladra... ah, não é cão, é gato, né?
+13|Até que você luta bem para um tapete ambulante.
+14|Já aprendeu a lição?
+16|A sua presença profana este lugar sagrado!
+17|Opa... Acho que entrei na porta errada.
+18|É uma pena que você morra por esse erro.
+19|O que é você? Um gato gigante?
+20|Que tolice vir até aqui sem nem saber a gravidade disso.
+21|Vamos, Bolinha de Pelo-chan, me mostre a sua força.
+22|Provoca tão rápido assim porque tem pressa de morrer?
+23|É imprudente lutar sem conhecer a verdadeira força do adversário.
+24|Zzz... Ainda está falando? Me acorde quando acabar.
+25|Essa arrogância será a sua ruína.
+26|Ah, claro. Um leãozão desses tinha que ser bom nisso, né?
+27|Aaargh! Minha orelha! Não...
+28|Sua tola! Pôr em perigo todos os seres vivos da Terra!
+29|Pode deixar que eu dou um jeito.
+30|Parece que só me resta matar você!
+31|Tá, tá, destruição iminente. Assim que eu pegar o orbe, vou embora.
+32|Que coragem a sua, vir até aqui.
+33|Está tentando me ameaçar? Assim não me assusta nem um pouco.
+34|A sua infantilidade me espanta!
+35|Meça os seus atos! Essa imprudência pode mudar o destino do mundo inteiro!
+36|Não se meta na minha vida.
+37|Nada mau. Mas não subestime o meu poder.
+38|Que tal ficar um pouco quieto?
+39|Você não sabe a hora de desistir...
+40|Isso não é nada. Você precisa ver quando eu lutar a sério.
+41|A sua insolência me espanta.
+42|O que será que acontece se eu te deixar furioso de verdade?
+43|Confiança demais pode custar a vida!
+44|Por que você põe o mundo em risco? Riqueza? Poder? Fama?
+45|Isso não é da sua conta.
+46|Você não consegue controlar esse poder. Pense bem.
+47|Hunf! Não se meta.
+49|Sua praga!
+50|Mortal imunda!
+51|Ha, ha, ha!
+52|Você não pode me derrotar!
+53|Vocês, humanos, vivem só um mísero instante. A minha vida é eterna! Por que ir contra o destino?
+54|Fica correndo às cegas! É só esforço inútil!
+55|Lutarei até você cair aos meus pés!
+56|É inútil!
+57|Que patético. Quer se esconder atrás desse enxame de insetos?
+58|Vai se esconder atrás desse enxame de insetos?
+59|Como será que a sua cabeça ficaria em cima da minha lareira?
+60|Eu gosto deste trabalho. Ao contrário de você!
+61|Varrer do mundo todos os vivos... Isso sim é um trabalho que vale a pena!
+62|Diga adeus à sua vida miserável!
+63|Que ideia tola, enfrentar alguém mais forte do que você.
+65|Parece que você está enfraquecendo. Desista.
+66|Você daria um belo casaco de pele!
+67|Quer um tempinho para recuperar o fôlego?
+68|Vai fugir? Isso não é nada digno de um deus.
+70|...Nada mau. Onde alguém fraco como você aprendeu tanta técnica?
+71|É segredo.
+72|Humana desprezível! Vou fazer o seu corpo em pedaços e rir dele!
+73|A sua cara não me é estranha. Você tem irmãos?
+74|Aquele lá é insignificante. O meu poder supera de longe o dele!
+75|Mas ele era mais cavalheiro do que você.
+76|Não tem nenhuma bobagem para me dizer?
+77|Até podia ser, mas é mais divertido te derrotar de uma vez.
+78|Você devia dar um jeito nesse sangue quente.
+79|PAREEEE!!!!
+80|Que garota atrevida.
+81|Que frase mais batida.
+82|São as últimas palavras que você vai ouvir!
+83|Já nos encontramos em algum lugar?
+84|Se fosse o caso, você nem estaria mais falando.
+85|Ha, ha, ha! Que garota divertida.
+86|Você não tem a menor chance!
+87|Fala tanto só para não admitir que está perdendo, é?
+88|Bom, muito bom! Você é mais forte do que eu esperava.
+89|Vou te mostrar que as aparências enganam.
+91|Está tremendo? Que patético...
+92|Os humanos dão valor demais às suas vidas insignificantes. É por isso que são fracos!
+93|A sua resistência é inútil.
+94|Logo você vai morrer, e eu vou saborear esse momento.
+95|Quanto mais você resistir, mais dolorosa será a morte. Renda-se logo ao descanso.
+96|Truques frágeis de uma humana fraca.
+97|Pare de resmungar e venha logo!
+98|Adoro finais felizes.
+99|A brincadeira acabou. Mostrarei o meu verdadeiro poder.
+100|Os seus pais sabem o que você anda fazendo aqui?
+101|Brincar com você é fácil demais...
+103|Você acha mesmo que eu tenho medo de você?
+104|O que você está querendo dizer, hein?
+106|Ouço daqui o seu coração tremer!
+107|Desta vez, não haverá piedade!
+108|Nada vai salvar você... É o seu fim!
+109|Você não pode me derrotar.
+110|A minha vitória está próxima!
+111|O que foi? Isso é toda a sua força?
+112|As suas armas não servem para nada aqui!
+113|Desta vez você não me escapa!
+114|Hã? Isso é você lutando a sério?
+115|O mesmo truque não funciona de novo. Sem uma técnica nova, você vai morrer. Quer saber? Morra!
+116|Farei de você um mero cadáver no chão.
+117|Agora é você que vai ter medo de mim!
+118|Quer mesmo viver para sempre? Deve ser um tédio...
+119|Todo mundo tem um ponto fraco. Inclusive você!
+120|Esse barulho alto é o seu coração?
+121|Vamos, fique pulando como sempre!
+122|Você não tem mais aliados!
+123|Você não é tão forte quanto pensa.
+124|Todos que me subestimaram tiveram o mesmo destino. Você é o próximo!
+126|Não me atrapalhe!
+127|Ah, desculpe. Eu achava que estava te ajudando.
+128|AAARGH!!!
+129|Quando você vai perceber que é inútil lutar contra mim?
+130|Sabe aquele ditado... o de matar o gato e não sei mais o quê.
+131|Que barulheira. Tem humano mais corajoso que você...
+132|Medo? Eu não tenho medo!
+133|Então por que não vem até aqui provar?
+134|E aí, Gatinho-chan? Já vai se render?
+135|É a última vez que você diz essas criancices.
+136|Chega de brincar com você!
+137|Ou seja, por mais que tente, você não consegue se livrar de mim.
+138|Aaargh!
+139|Quanto esforço inútil, hein!
+140|Isso é só imaginação sua.
+141|O fim está próximo. Dá para sentir o seu medo.
+142|Que ridículo...
+143|Não adianta disfarçar!
+144|Desta vez não vou deixar você fugir!
+145|Humana miserável!
+147|Você não pode vencer!
+148|Destruir!
+149|Aniquilar!
+150|Destruirei tudo o que é seu!
+151|O meu poder é infinito! Ninguém pode me deter!
+152|As chamas envolverão o mundo! Não há como impedir!
+153|Venha comigo, ou morrerá!
+154|Não! Reaja!
+155|Acorde e pare de lutar comigo! Somos amigos, lembra?
+156|Não consigo ver quem você é de verdade... Mas sei que, no fundo, você ouve a minha voz.
+157|Por favor! Lute contra as Trevas! Faça isso... por mim!
+158|Você sabe o que está fazendo?! Isso é loucura!
+159|Você sabe no que se transformou?
+160|Não quero te machucar. Não quero... ter que fazer essa escolha.
+161|Se você destruir o mundo, vai se destruir também.
+162|Você não compreende a beleza das coisas que perecem?
+163|Que sentido tem esta luta?!
+164|Este é o fim do mundo que você conhece...
+165|Você não entende o que precisa ser feito?
+166|Por que fazer isso?! Não se lembra de quem você é de verdade?
+167|Achei que a gente fosse amigo...
+168|Isso não vai levar a nada. Você não percebe?
+169|É verdade que as Trevas te dominam. Mas você mesmo pode romper com isso.
+171|Você não pode vencer! O meu poder cresce sem parar!
+172|Isso! O seu desespero me dá poder. Ha, ha, ha!
+173|Vou destruir tudo!
+174|Quando tudo acabar, o bem e o mal perderão o sentido!
+175|Eu sou a resposta para os problemas deste mundo cheio de podridão e mentiras!
+176|O mundo me agradecerá por ter acabado com esta desgraça.
+177|Caia de joelhos e admita a derrota!
+178|De joelhos! Obedeça.
+179|Eu não perecerei! Eu sou o salvador!
+180|Vou esmagar você!
+181|Pereça!
+182|É o seu fim!
+183|Isso é loucura!
+184|Lutar contra o mundo? Que absurdo!
+185|Você está louco!
+186|Aaah! O que foi isso agora?
+187|Pare! Se você não parar...
+188|Pare com isso! Por favor!
+189|Pare! Não importa quem vença, nós dois perdemos!
+190|Não se lembra de quem você é de verdade? Por favor, pare com isso!
+191|Você está possuído pelas Trevas! Por que não entende?
+192|O que eu faço para você voltar a si?
+193|Siga o meu exemplo e crie um bom futuro.
+194|Que futuro glorioso eu criarei!
+195|Siga o seu destino!
+196|Magnífico! O bem e o mal já não existem.
+197|Me diga como te salvar.
+198|Você não vê que é só um fantoche das Trevas?
+199|A gente era amigo. Encare o seu coração e se lembre de quem você é.

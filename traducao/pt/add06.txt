@@ -1,0 +1,5 @@
+0|A Bola de Fogo é uma boa maneira de derrotar o Ser da Luz. \n Use 'Travar mira' para não perder o inimigo de vista.
+1|Os medidores no canto superior esquerdo mostram a energia restante. \n Com pelo menos um deles aceso, você pode assumir a forma especial.
+2|A forma especial consome a energia dos medidores. \n Fora da forma especial, ataque os inimigos para recuperar a energia.
+3|Pausa
+4|Pressione qualquer botão para continuar...

@@ -1,0 +1,9 @@
+0|souls_collected|Souls collected:|J 回収したソウル量：
+1|objects_destroyed|Objects destroyed:|J 破壊したオブジェクト：
+2|valuables_found|Valuables found:|J 発見した貴重品：
+3|artifact_parts_found|Artifact parts found:|J 発見した秘宝：
+4|hits_taken|Hits taken:|J 受けたヒット数：
+5|monsters_killed|Monsters killed:|J 倒したモンスター：
+6|total_monsters_killed|Total monsters killed:|J 倒したモンスター合計：
+7|difficulty_bonus|Difficulty bonus:|J 難易度ボーナス：
+8|reward|Souls rewarded:|J ボーナスのソウル量：

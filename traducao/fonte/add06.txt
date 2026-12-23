@@ -1,0 +1,5 @@
+0|tut_white_lion|Good way to kill The Light is to use Fireballs. \n Using 'Lock Target' can help keep him in sight.|J 「光の者」を倒すには「ファイアボール」が有効です。\n「ターゲットロック」を使うと、相手を見失わずに戦えます。
+1|tut_super_1|Diamonds in the top left of screen show how much energy you've got. \n When at least one diamond is lit up, you can activate your special form.|J 画面左上のメーターは、エネルギー残量を示しています。\nメーターが1つでも点灯していれば、特殊形態になれます。
+2|tut_super_2|Active special form draws energy from diamonds. \n Replenish energy by attacking enemies when special form deactivates.|J 特殊形態になると、メーターのエネルギーを消費します。\n特殊形態ではないきに敵を攻撃すると、エネルギーが回復します。
+3|game_menu_pause|Pause|J ポーズ
+4|press_any_button_msg|Press any button to continue...|J ボタンを押すと続行します・・・

@@ -1,0 +1,135 @@
+0|header|X-Blades (Settings)|J Ｘブレード（設定）
+1|close|Close|J 閉じる
+3|settings/ultralow|min|J 最低
+4|=add03:9
+5|=add03:8
+6|=add03:7
+7|settings/max|max|J 最高
+8|settings/custom|custom|J カスタム
+10|=add03:9
+11|=add03:8
+12|=add03:7
+13|=launcher:7
+14|setting/off|Off|J オフ
+16|=launcher:14
+19|tab/settings|Settings|J 設定
+20|tab/update|Updates|J アップグレード
+22|settings/main|Main settings|J 主設定
+23|settings/main/resolution|Resolution|J 解像度
+24|settings/main/windowed|Windowed|J ウィンドウモード
+25|settings/main/brightness|Gamma|J ガンマ値
+26|settings/main/graphics|Graphics quality|J 画質
+28|settings/main/soundsettings|Sound settings|J SE設定
+29|settings/main/sound_title|Clear the check mark to permanently switch off the sound|J 音声をオフに設定するにはチェックを外してください。
+30|settings/main/sound|Sound|J SE
+31|settings/main/reverb_title|Clear the check mark to disable special sound surrounding effects|J サラウンドエフェクトをオフに設定するにはチェックを外してください。
+32|settings/main/reverb|Surrounding effects|J サラウンドエフェクト
+33|=gui_pc:27
+35|settings/adv|Advanced settings|J 詳細設定
+36|settings/adv/fsaa|Antialiasing|J アンチエイリアシング
+37|settings/adv/fsaa_title|For an obsolete video adapter, it is recommended to disable Antialiasing.|J 旧式のビデオアダプタをお使いの場合は、無効にすることを推奨します。
+38|settings/adv/anisotropy|Anisotropy|J アニソトロピー
+39|settings/adv/anisotropy_title|For an obsolete video adapter, it is recommended to disable Anisotropy.|J 旧式のビデオアダプタをお使いの場合は、無効にすることを推奨します。
+40|=add03:6
+41|settings/adv/tex_quality_title|It is recommended to decrease the texture quality if the game is running slow.|J テクスチャの品質です。ゲームの動作が遅い場合は、低い値に設定することを推奨します。
+42|settings/adv/hdr_title|Lighting effects. It barely affects the performance of up-to-date video adapters. Disabling this option will improve the performance of obsolete video adapters only.|J 光源の効果です。最新のビデオアダプタをお使いの場合は、ゲームの動作にほぼ影響はありません。無効にすると動作が向上するのは、旧式のビデオアダプタをお使いの場合のみです。
+43|=add03:11
+44|settings/adv/adaptation_title|Clear the check mark to switch off autoexposure effects|J 自動露出エフェクトをオフに設定するにはチェックを外してください。
+45|settings/adv/adaptation|Auto-exposure|J 自動露出
+46|settings/adv/dynlight_title|Clear the check mark to switch off dynamic lights effects|J 動的光源エフェクトをオフに設定するにはチェックを外してください。
+47|settings/adv/dynlight|Dynamic lights|J 動的光源
+48|settings/adv/bump_title|Bump Mapping. Enabling this option affects the performance of the game greatly, though it improves graphics as well.|J バンプマッピングです。有効にするとゲームの動作に大きく影響しますが、画質は向上します。
+49|settings/adv/bump|Bump|J バンプ
+50|settings/adv/parallax_title|Parallax shading adds more realistic view. Enabling this option affects the performance of the game, though it improves graphics as well.|J 視差シェーディングを適用すると、よりリアルな視点でゲームを楽しめます。有効にするとゲームの動作に影響しますが、画質は向上します。
+51|settings/adv/parallax|Parallax|J 視差
+53|updates/not_checked|Press 'check for updates' to get the available updates list|J 「アップデートの確認」を押すと、入手可能なアップデートの一覧が表示されます。
+54|updates/auto|Autocheck for updates|J アップデートの自動確認
+55|updates/check_title|Press 'check for updates' to get the available updates (you need to be connected to Internet).|J 「アップデートの確認」を押すと、入手可能なアップデートをダウンロードできます（インターネットに接続している必要があります）。
+56|updates/check|Check for updates|J アップデートの確認
+57|updates/dl_title|Press to start downloading an update|J アップデートファイルのダウンロードを開始するにはこちらを押してください。
+58|updates/dl|Download update|J アップデートのダウンロード
+59|updates/progress_title|Current state of downloading.|J ダウンロードの進行状況です。
+60|run_title|Run game with current settings.|J 現在の設定でゲームを起動します。
+61|run|Run game|J ゲームを起動
+62|exit_title|Save settings and exit|J 設定を保存して終了
+63|exit|Exit|J 終了
+65|as/enter_serial_caption|Enter serial number:|J シリアル番号を入力してください：
+66|as/invalid_serial|This serial number is invalid|J シリアル番号が無効です
+67|as/ok|OK|J OK
+68|as/back|Back|J 戻る
+69|=launcher:67
+70|=launcher:68
+71|as/activation_method_caption|X-Blades Product Activation|J Ｘブレード　製品アクティベーション
+72|as/activation_method_descr|To play X-Blades, you must activate the product. You can do this via the Internet (requires an active Internet connection) or by phone. The activation process via Internet requires no personal data. It only takes seconds.<br>You can also register X-Blades. As a registered user you will have access to complementary bonus material and other benefits. If you don't want to register at this time, just uncheck the field below.<br><br>Activation by phone is anonymous.|J 『Ｘブレード』をプレイするには、製品のアクティベーションを行う必要があります。アクティベーションは、インターネット経由（インターネットへの接続が有効になっている必要があります）でごく短時間で行うことができます。アクティベーションの際、お客様の個人情報は不要です。<br><br>\nまた、『Ｘブレード』のユーザー登録も行うことができます。ユーザー登録を行うと、様々なボーナス典等を入手できます。今すぐユーザー登録をしない場合は、下欄のチェックを外してください。<br><br>\n<br><br>
+73|as/register_checkbox|Register now|J 今すぐユーザー登録する
+74|as/hardware_changed|<br><br>A hardware configuration change has been detected|J ハードウェア構成の変更を検知しました。
+75|as/activate_inet_title|Activate product via Internet|J インターネットでアクティベーションを行う
+76|as/activate_phone_title|Activate product by Phone|J 電話でアクティベーションを行う
+77|as/activate_inet|Activate via Internet|J インターネットでアクティベーションを行う
+78|as/activate_phone|Activate by Phone|J 電話でアクティベーションを行う
+79|as/activate_later|Activate later|J 後でアクティベーションを行う
+80|=launcher:79
+81|as/activation_phone_caption|Activation by phone|J 電話でのアクティベーション
+82|as/activation_phone_descr|You decided to activate X-Blades by phone? From Germany: 01805 - 989939 (ZUXXEZ), from other countries: +49(0)721- 91510500|J 電話でアクティベーションを行いますか？　ドイツから行う場合：01805 - 989939 （ZUXXEZ）　その他の国から行う場合：+49(0)721- 91510500
+83|as/activation_key_caption|You will be asked for the following activation code:|J 以下のアクティベーションコードが必要となります：
+84|as/activation_key_response_desc|You'll get an access code. Please enter it in the field below:|J アクセスコードをお知らせします。下欄に入力してください：
+85|as/invalid_act_code|Product activation failed! You entered an invalid access code. Please check the code and try again.|J 製品アクティベーションを完了できませんでした。入力したアクセスコードが無効です。アクセスコードを確認して、もう一度お試しください。
+86|as/activation_phone_info_caption|Activation successful!|J アクティベーションが完了しました。
+87|as/activation_phone_info_descr|Thank you! X-Blades product activation has been completed successfully.|J ありがとうございます。『Ｘブレード』製品アクティベーションは無事完了しました。
+88|as/activation_key_info_caption|Your access code is:|J お客様のアクセスコード：
+89|as/activation_key_info_desc|Please write down this access code for future use.|J このアクセスコードは今後使用する時のため、メモに取るなどして大切に保管してください。
+90|as/activation_inet_caption|Internet connection info|J インターネット接続に関する情報
+91|as/activation_inet_descr|It won't happen often, but you may need to provide your Internet connection information (e.g. proxy servers). To do this, just press the 'Connection settings' button (normally you'll just hit the 'Continue' button).|J 通常は起こらないことですが、インターネット接続に関する情報（プロキシサービス等）のご提供をお願いする場合があります。情報のご提供は、「接続設定」ボタンを押すと実行できます（通常は「続行」ボタンを押すだけで完了します）。
+92|as/inet_start_title|Continue|J 続行
+93|=launcher:92
+94|as/inet_config_title|Press to change your connection settings|J 接続設定
+95|as/inet_config|Connection settings|J 接続設定
+96|as/inet_config_caption|Select Internet connection settings|J インターネットの接続設定を選択してください。
+97|as/ic/direct|Direct connection to Internet|J インターネットに直接接続
+98|as/ic/default|Use default configuration from registry|J レジストリのデフォルト設定を使用
+99|as/ic/manual|Manual proxy configuration:|J 手動プロキシ設定：
+100|/as/ic/proxy|Proxy server:|J プロキシサーバー：
+101|/as/ic/user|Proxy username:|J プロキシユーザー名：
+102|/as/ic/pass|Proxy password:|J プロキシパスワード：
+103|as/registration_caption|Registration|J ユーザー登録
+104|as/registration_descr|Please fill in the boxes below. All marked boxes must be filled in.|J 以下のボックスに記入してください。*印のついたボックスは全て記入する必要があります。
+105|as/reg/first|First name*|J 名*
+106|as/reg/last|Last name*|J 姓*
+107|as/reg/addr|Address*|J 住所*
+108|as/reg/addr2|Address2|J 住所2
+109|as/reg/zip|ZIP/POSTCODE*|J 郵便番号*
+110|as/reg/city|City*|J 市町村名*
+111|as/reg/state|State/Shire|J 都道府県名*
+112|as/reg/country|Country*|J 国名*
+113|as/reg/birth|Birth date*<br>(YYYY-MM-DD)|J 誕生日*<br>（YYYY-MM-DD形式）
+114|as/reg/gender|Gender*|J 性別*
+115|as/reg/email|Email*|J 電子メールアドレス*
+116|as/reg/phone|Phone|J 電話番号
+117|as/reg/fax|Fax|J ＦＡＸ番号
+118|as/reg/cpu|CPU|J CPU
+119|as/reg/ram|RAM|J メインメモリ
+120|as/reg/video|Graphic card|J グラフィックカード
+121|as/reg/sound|Sound card|J サウンドカード
+122|as/reg/os|Operating system|J オペレーティングシステム
+123|as/reg/gender/m|M|J 男性
+124|as/reg/gender/f|F|J 女性
+125|as/reg/error|Please fill in all the mandatory boxes|J 必須項目は全て記入してください。
+126|as/inet/init|Connecting…|J 接続中・・・
+127|as/inet/noserver|Connection failed.\n(Activation server not specified).|J 接続できませんでした。\n（アクティベーションサーバーが指定されていません）
+128|as/inet/server_error|Connection failed. Can't connect with server. Please check your Internet connection (note that the activation procedure uses HTTPS protocol).\nIf your Internet connection is OK, it may be that the server is temporarily unavailable - please try again later.|J 接続に失敗しました。サーバーに接続できません。インターネットの接続状況をご確認ください（注：アクティベーションにはHTTPSプロトコルを使用します）。\nインターネットの接続状況に問題がない場合、サーバーが一時的に利用不可となっている可能性があります。しばらくしてからもう一度お試しください。
+129|as/inet/serial_error|Activation failed. Invalid serial number key. (Not found in activation database).|J アクティベーションに失敗しました。シリアル番号キーが無効です（アクティベーションデータベース内に存在しません）。
+130|as/inet/key_error|Activation failed. (Invalid activation key).|J アクティベーションに失敗しました。（アクティベーションキーが無効）
+131|as/inet/int_error|Activation failed. (Internal server error).|J アクティベーションに失敗しました。（サーバーの内部エラー）
+132|as/inet/db_error|Activation failed. (Database connection error).|J アクティベーションに失敗しました。（データベース接続エラー）
+133|as/inet/hard_warn|Activation failed. You have activated the game too many times. Please activate by phone.|J アクティベーションに失敗しました。アクティベーションの実行回数が多すぎます。お電話でアクティベーションを行ってください。
+134|as/inet/hard_error|Activation failed. There are too many activation attempts on different computers. Please activate by phone.|J アクティベーションに失敗しました。複数のコンピュータ上でアクティベーションを何度も実行しすぎています。お電話でアクティベーションを行ってください。
+135|as/later_register_caption|Your game is not registered|J 製品のユーザー登録が済んでいません。
+136|as/later_register_descr|As a registered user you will have instant access to complementary bonus material and other benefits. Do you want to register now?|J ユーザー登録をすると、様々なボーナス特典を今すぐ入手できます。今すぐユーザー登録しますか？
+137|as/later/now|Register me now!|J 今すぐ登録する
+138|as/later/later|Remind me later|J 後で登録する
+139|as/later/never|Never register|J 登録しない
+141|remove_saves_question|Do you want to delete all saved games and settings?|J 全てのセーブデータと\t設定を削除しますか？
+143|settings/main/speaker_title|Choose your speakers type|J スピーカー
+144|setting/speaker/default|Default|J デフォルト
+145|setting/speaker/stereo|Stereo|J ステレオ
+146|setting/speaker/5.1|5.1|J 5.1

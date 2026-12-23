@@ -1,0 +1,75 @@
+0|(vazio)
+2|ATAQUE
+3|Ataque com as gunblades.
+4|TIRO
+5|O modo de tiro básico das gunblades.
+6|TIRO DUPLO
+7|Uma mão atira para a frente enquanto a outra atira na direção escolhida.
+8|TERREMOTO
+9|Uma habilidade especial que derruba todos os inimigos próximos. Não afeta criaturas voadoras.
+10|FÚRIA DE FOGO
+11|Uma explosão flamejante queima todos os inimigos próximos.
+12|FLOR DE GELO
+13|Cristais de gelo brotam da terra e congelam todos os inimigos próximos.
+14|ESPADA CINTILANTE
+15|Uma habilidade especial que lança o inimigo para o alto e permite retalhar o corpo dele no ar.
+16|CURA
+17|Recupera a vida de Ayumi.
+18|BOLA DE FOGO
+19|Lança uma bola de fogo no alvo. Ela explode, queima e derruba os inimigos.
+20|FLECHA DE GELO
+21|A flecha de gelo congela os alvos. As lâminas e o "Terremoto" são muito eficazes contra inimigos congelados.
+22|RELÂMPAGO
+23|Lança uma descarga elétrica no alvo.
+24|RELÂMPAGO EM CADEIA
+25|Parecido com o Relâmpago, mas, depois de atingir o alvo, ricocheteia algumas vezes e atinge também os inimigos ao redor.
+26|RAIO DE LUZ
+27|Uma magia intensa da Luz atinge o alvo.
+28|TIRO FURIOSO
+29|Gasta fúria para atirar com o dobro da velocidade. Se faltar fúria, o tiro sai normal.
+30|BALAS FURIOSAS
+31|Parecido com o Tiro Furioso, mas as balas atravessam os inimigos e seguem ricocheteando.
+32|LÂMINAS DE FOGO
+33|Adiciona magia de fogo aos ataques e às balas de Ayumi.
+34|LÂMINAS ELÉTRICAS
+35|Adiciona magia elétrica aos ataques e às balas de Ayumi.
+36|LÂMINAS DE LUZ
+37|Adiciona magia da Luz aos ataques e às balas de Ayumi.
+38|TELETRANSPORTE
+39|Leva Ayumi em um instante a um lugar afastado, permitindo evitar o perigo.
+40|GOLPE TRANSPASSANTE
+41|Teletransporte com um ataque poderoso.
+42|GOLPE PERFURANTE
+43|Ayumi salta bem alto e dá um golpe fatal no inimigo. Muito eficaz contra inimigos voadores.
+44|BOLA DAS TREVAS
+45|O poder da magia das Trevas atinge o alvo, explode e derruba o inimigo.
+46|FÚRIA DAS TREVAS
+47|Uma explosão de magia das Trevas atinge todos os inimigos próximos.
+48|FORMA DAS TREVAS
+49|Ayumi assume a Forma das Trevas. A velocidade de movimento e de ataque aumenta.
+50|FORMA DA LUZ
+51|Ayumi assume a Forma da Luz. A velocidade de movimento e de ataque aumenta.
+52|CLARÃO DE LUZ
+53|Magia que queima todos os inimigos próximos com a Luz.
+54|CURA MÁXIMA
+55|Recupera toda a vida de Ayumi.
+56|FÚRIA
+57|Recupera a fúria de Ayumi.
+58|FÚRIA MÁXIMA
+59|Recupera toda a fúria de Ayumi.
+60|TIRO AMPLO
+61|Atira em uma área ampla.
+62|MEGATIRO
+63|Carrega e dispara balas enormes.
+64|TIRO AMPLO MELHORADO
+65|Uma versão mais forte do Tiro Amplo.
+66|MEGATIRO MELHORADO
+67|Reduz o tempo de carga.
+68|MELHORIA DE REGENERAÇÃO 1
+69|A vida de Ayumi se regenera mais rápido.
+70|MELHORIA DE REGENERAÇÃO 2
+72|MELHORIA DE REGENERAÇÃO 3
+74|MELHORIA DE FORMA ESPECIAL 1
+75|As Formas da Luz e das Trevas de Ayumi duram mais tempo.
+76|MELHORIA DE FORMA ESPECIAL 2
+78|MELHORIA DE FORMA ESPECIAL 3

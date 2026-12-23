@@ -1,0 +1,2 @@
+0|level_complete|Level Complete|J VICTORY！
+1|level_finished|Area cleared!|J AREA CLEAR！
